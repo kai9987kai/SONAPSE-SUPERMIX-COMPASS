@@ -1,0 +1,23 @@
+test_crossed_draws_match_direct_row_expansion (test_screen.BootstrapTests.test_crossed_draws_match_direct_row_expansion) ... ok
+test_blind_head_cannot_receive_provenance (test_screen.ScreenTests.test_blind_head_cannot_receive_provenance) ... ok
+test_both_imputers_hide_all_selected_truths (test_screen.ScreenTests.test_both_imputers_hide_all_selected_truths) ... ok
+test_codec_keeps_missing_unknown_and_hidden_distinct (test_screen.ScreenTests.test_codec_keeps_missing_unknown_and_hidden_distinct) ... ok
+test_exact_drafts_and_genuine_checks_still_consume_budget (test_screen.ScreenTests.test_exact_drafts_and_genuine_checks_still_consume_budget) ... ok
+test_schedules_share_rounding_and_keep_checks_independent (test_screen.ScreenTests.test_schedules_share_rounding_and_keep_checks_independent) ... ok
+test_tree_imputers_never_chain_or_split_on_their_own_column (test_screen.ScreenTests.test_tree_imputers_never_chain_or_split_on_their_own_column) ... ok
+test_unseen_imputer_matches_smoothed_counts_on_visible_cells_only (test_screen.ScreenTests.test_unseen_imputer_matches_smoothed_counts_on_visible_cells_only) ... ok
+test_verification_restores_only_the_prefix_and_protects_missing_values (test_screen.ScreenTests.test_verification_restores_only_the_prefix_and_protects_missing_values) ... ok
+test_cached_development_split_sizes_without_fitting (test_screen.SplitTests.test_cached_development_split_sizes_without_fitting) ... ok
+test_duplicate_groups_are_indivisible_and_order_independent (test_screen.SplitTests.test_duplicate_groups_are_indivisible_and_order_independent) ... ok
+test_protocol_constants (test_screen.SplitTests.test_protocol_constants) ... ok
+test_corruption_counts (test_evidence.EvidenceTests.test_corruption_counts) ... ok
+test_ledger_counts (test_evidence.EvidenceTests.test_ledger_counts) ... ok
+test_split_and_paired_intervals (test_evidence.EvidenceTests.test_split_and_paired_intervals) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 6.561s
+
+OK
+Recount rejected one-bit alteration in receipts/adult.bits
+Recount rejected one-bit alteration in PREREG.md
+Recount rejected one-bit alteration in screen.py

@@ -6,8 +6,12 @@ the 95% paired interval spanned −0.494 to +0.625 points. All four development
 datasets fell below the threshold. The [brief](BRIEF.md) requires stopping
 here, before building a trust scorer or opening any sealed data.
 
-[**Open the offline report**](REPORT.html) · [Verdict](VERDICT.md) ·
+[**Offline report**](REPORT.html) · [Verdict](VERDICT.md) ·
 [Negative results](NEGATIVE_RESULTS.md) · [Frozen protocol](PREREG.md)
+
+On GitHub, download `REPORT.html` and open it locally to use the dataset
+controls. The report embeds all five charts. The [validation records](validation/README.md)
+include the original study ZIP, CPU replay logs, checksums and screenshots.
 
 ![Mean and dataset-level differences between the tag oracle and the blind classifier](plots/headroom.svg)
 

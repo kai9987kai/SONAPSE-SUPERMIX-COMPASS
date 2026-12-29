@@ -1,0 +1,92 @@
+adult: 9,652 rows, +214 net correct over ten seeds, +0.2217 pp
+heart_disease: 186 rows, +9 net correct over ten seeds, +0.4839 pp
+online_shoppers: 2,557 rows, -68 net correct over ten seeds, -0.2659 pp
+wine_quality: 1,301 rows, -25 net correct over ten seeds, -0.1922 pp
+Verified 9,861,120 paired-arm outcomes across 288 accuracy points. Mean gap +0.0619 pp.
+7666668 records checked
+C_adult {'outbound': 79.82822512949656, 'shuffled_typing': 76.15574391417398, 'abl_no_trust': 76.39119218721208} 3.672481215322577
+C_heart_disease {'outbound': 56.734612310151874, 'shuffled_typing': 55.875299760191844, 'abl_no_trust': 57.673860911270985} 0.8593125499600305
+B {'outbound': 82.2375, 'shuffled_typing': 55.77395833333333, 'abl_no_trust': 75.49895833333333} 26.463541666666664
+2021376 records checked
+online_shoppers {'outbound_v2': 81.37142857142857, 'shuffled_typing': 78.4268077601411, 'abl_no_trust': 77.37001763668431} 2.9446208112874643
+wine_quality {'outbound_v2': 57.41922034604961, 'shuffled_typing': 54.87596414425683, 'abl_no_trust': 58.97435897435898} 2.5432562017927864
+Verified outbound.json 5085b4939276af9acdd95573bc9efce8a683609b703a047a8380d97c9020b114
+v2 {'targeted': 2742, 'predictive': 1560, 'adaptive': 1754} {'targeted': 0.23802083333333332, 'predictive': 0.13541666666666666, 'adaptive': 0.15225694444444443}
+v3 {'targeted': 609929, 'predictive': 95556, 'random': 112571, 'weighted': 610223} {'targeted': 0.9927229817708333, 'predictive': 0.15552734375, 'random': 0.18322102864583334, 'weighted': 0.9932014973958333}
+Verified counterpoint.json d8d39d279ee9e9f30f6ca2246421c56023978f577a913f0ae55fd800bfbb074d
+AION E01 learned 65.781250% vs static 93.828125%, 69.12% fewer modeled MACs
+Verified aion.json 5911d322880ea9804c8a269bb7dd10997833e6399addf9a1c448d0239001e034
+sealed_test_id {'byte_matched_gru': 60.234375, 'recon_transfer': 31.875, 'native_ceiling': 48.4375}
+sealed_test_ood_layout {'byte_matched_gru': 33.59375, 'recon_transfer': 18.5546875, 'native_ceiling': 29.375}
+sealed_test_ood_class {'byte_matched_gru': 19.375, 'recon_transfer': 9.3359375, 'native_ceiling': 14.2578125}
+Verified transfer.json 85179befbb6c9d6f702f298bf3cb4b0256e601d2659609590b8ac7944ebbc0b8
+Supermix context checks complete context.json
+Verified context.json 3111f85e318a1d7008f32b37c9faf1481b7e1248f867b002860c23e04d50fb2c
+All five Phase 0 receipts matched byte for byte.
+heart_disease: 1/10 seeds
+heart_disease: 2/10 seeds
+heart_disease: 3/10 seeds
+heart_disease: 4/10 seeds
+heart_disease: 5/10 seeds
+heart_disease: 6/10 seeds
+heart_disease: 7/10 seeds
+heart_disease: 8/10 seeds
+heart_disease: 9/10 seeds
+heart_disease: 10/10 seeds
+online_shoppers: 1/10 seeds
+wine_quality: 1/10 seeds
+wine_quality: 2/10 seeds
+wine_quality: 3/10 seeds
+wine_quality: 4/10 seeds
+online_shoppers: 2/10 seeds
+wine_quality: 5/10 seeds
+wine_quality: 6/10 seeds
+wine_quality: 7/10 seeds
+online_shoppers: 3/10 seeds
+wine_quality: 8/10 seeds
+wine_quality: 9/10 seeds
+wine_quality: 10/10 seeds
+online_shoppers: 4/10 seeds
+online_shoppers: 5/10 seeds
+adult: 1/10 seeds
+online_shoppers: 6/10 seeds
+online_shoppers: 7/10 seeds
+online_shoppers: 8/10 seeds
+online_shoppers: 9/10 seeds
+online_shoppers: 10/10 seeds
+adult: 2/10 seeds
+adult: 3/10 seeds
+adult: 4/10 seeds
+adult: 5/10 seeds
+adult: 6/10 seeds
+adult: 7/10 seeds
+adult: 8/10 seeds
+adult: 9/10 seeds
+adult: 10/10 seeds
+{'gap_pp': 0.06187253820207129, 'ci_pp': [-0.493649202712016, 0.6253415507947055], 'panels_at_least_3pp': 0, 'advance': False}
+adult: 9,652 rows, +214 net correct over ten seeds, +0.2217 pp
+heart_disease: 186 rows, +9 net correct over ten seeds, +0.4839 pp
+online_shoppers: 2,557 rows, -68 net correct over ten seeds, -0.2659 pp
+wine_quality: 1,301 rows, -25 net correct over ten seeds, -0.1922 pp
+Verified 9,861,120 paired-arm outcomes across 288 accuracy points. Mean gap +0.0619 pp.
+test_crossed_draws_match_direct_row_expansion (test_screen.BootstrapTests.test_crossed_draws_match_direct_row_expansion) ... ok
+test_blind_head_cannot_receive_provenance (test_screen.ScreenTests.test_blind_head_cannot_receive_provenance) ... ok
+test_both_imputers_hide_all_selected_truths (test_screen.ScreenTests.test_both_imputers_hide_all_selected_truths) ... ok
+test_codec_keeps_missing_unknown_and_hidden_distinct (test_screen.ScreenTests.test_codec_keeps_missing_unknown_and_hidden_distinct) ... ok
+test_exact_drafts_and_genuine_checks_still_consume_budget (test_screen.ScreenTests.test_exact_drafts_and_genuine_checks_still_consume_budget) ... ok
+test_schedules_share_rounding_and_keep_checks_independent (test_screen.ScreenTests.test_schedules_share_rounding_and_keep_checks_independent) ... ok
+test_tree_imputers_never_chain_or_split_on_their_own_column (test_screen.ScreenTests.test_tree_imputers_never_chain_or_split_on_their_own_column) ... ok
+test_unseen_imputer_matches_smoothed_counts_on_visible_cells_only (test_screen.ScreenTests.test_unseen_imputer_matches_smoothed_counts_on_visible_cells_only) ... ok
+test_verification_restores_only_the_prefix_and_protects_missing_values (test_screen.ScreenTests.test_verification_restores_only_the_prefix_and_protects_missing_values) ... ok
+test_cached_development_split_sizes_without_fitting (test_screen.SplitTests.test_cached_development_split_sizes_without_fitting) ... ok
+test_duplicate_groups_are_indivisible_and_order_independent (test_screen.SplitTests.test_duplicate_groups_are_indivisible_and_order_independent) ... ok
+test_protocol_constants (test_screen.SplitTests.test_protocol_constants) ... ok
+test_corruption_counts (test_evidence.EvidenceTests.test_corruption_counts) ... ok
+test_ledger_counts (test_evidence.EvidenceTests.test_ledger_counts) ... ok
+test_split_and_paired_intervals (test_evidence.EvidenceTests.test_split_and_paired_intervals) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 6.849s
+
+OK
+PASS: exact receipts, paired decisions, intervals, five figures, report and ledger.

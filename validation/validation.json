@@ -1,0 +1,67 @@
+{
+  "checkout": "8ba7d0dbad12bdc94be5d3ece5ca07a70b50d02a",
+  "zip": {
+    "name": "SUPERMIX-COMPASS.zip",
+    "sha256": "4e37a43ec98ad566773efa50e1531d6bd72d09acb84496cd98bbc9620655d1d7",
+    "files": 49
+  },
+  "system": {
+    "python": "3.12.10",
+    "system": "Windows",
+    "release": "11",
+    "machine": "ARM64"
+  },
+  "protocol_and_result_sha256": {
+    "PREREG.md": "0aedeb61ec313b39cbf372061554516b7b4b1f4783ab5abaac14d2d0e323c790",
+    "receipts/headroom.json": "d609d0e56cd907b4ec0785e7d075bc95282cd4371b5e7b70738169083523bb0f",
+    "receipts/paired_counts.csv": "9dc3f5740bdb0b52600083ab51210a15376ec3b9ebc56c084278278b148a6f21",
+    "REPORT.html": "300ca0beeda1f9997947d13f23a2fc449cd7ff0a16457c1916d6dd4a5f29c988"
+  },
+  "local_verification": [
+    {
+      "log": "replay.log",
+      "sha256": "d4c176bd8eccb6ece1eace57da6717e3d3c30501e7f6da2b817a7b72f76f8004",
+      "command": "python reproduce.py --isolated",
+      "commit": "a572e1d9c730a4df8c7723817276d3ccb7f53403",
+      "tests_passed": 12,
+      "scope": "full CPU replay including five upstream receipts",
+      "omitted_setup_lines": 5,
+      "original_sha256": "b490a60c2b5f660b8046dbc13d46ba6cc0aa291a5be352ea02683072acb7b854"
+    },
+    {
+      "log": "final-replay.log",
+      "sha256": "c80e00283302b69bf8b5ef4da30bbd0cfded1653012e35bc654b48ee0c832094",
+      "command": "python reproduce.py",
+      "commit": "8ba7d0dbad12bdc94be5d3ece5ca07a70b50d02a",
+      "tests_passed": 15,
+      "scope": "full CPU replay including five upstream receipts",
+      "original_sha256": "deea4b9175ca2a244c44c542a57da97b405d7cd324570a3cf910b2cea524be7e"
+    },
+    {
+      "log": "archive-check.log",
+      "sha256": "d126928f248831b739ced1d1078868bfefde3919854554ce01b88c660f216aa7",
+      "command": "python -m unittest -v test_screen test_evidence",
+      "commit": "8ba7d0dbad12bdc94be5d3ece5ca07a70b50d02a",
+      "tests_passed": 15,
+      "scope": "isolated ZIP checks plus three negative integrity checks",
+      "original_sha256": "2c1f7cb33f0476a56873ee6c6763906c9942866b9c01671d9fc62da624d2ca4c"
+    },
+    {
+      "log": "run-20261229-1748.log",
+      "sha256": "e3e234932d47f691611d5b66a184ff48729b09c8faf584761e63675596597280",
+      "command": "python reproduce.py",
+      "commit": "8ba7d0dbad12bdc94be5d3ece5ca07a70b50d02a",
+      "tests_passed": 15,
+      "scope": "Repeat full CPU replay including five upstream receipts",
+      "original_sha256": "04205ba0b26d5b6323c0593e9a384175f70caa19be346e76a99f309c73ef3f79"
+    }
+  ],
+  "screenshots": {
+    "screenshots/summary.png": "c80080ee0e61605d8b2604f9f4b1b9f22a675070cfca503318b937e833ba1d4b",
+    "screenshots/adult.png": "edd42a2f948d93e38f0693e0be77b76d3915e8f212e6bfd2ccfd1248acb8b542",
+    "screenshots/heart_disease.png": "59189f519646ce5cd81dc01cf9cf358843939f1c9c3e0e329e37506cbff01093",
+    "screenshots/online_shoppers.png": "b683ec6e319ac0e6ccd238e149c246de76fff0ee3fae28d6a704a298e5d6c3d8",
+    "screenshots/wine_quality.png": "c3a698db88b3066afd968b41646c45122be7e68bd3f199b20fe8994f61ef2aee"
+  },
+  "preview_playwright_version": "1.65.2"
+}
