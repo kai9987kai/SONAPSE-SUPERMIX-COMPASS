@@ -67,8 +67,8 @@ def main():
         build(replay, folder / "plots", folder / "REPORT.html")
         if (folder / "REPORT.html").read_bytes() != (ROOT / "REPORT.html").read_bytes():
             raise ValueError("Offline report differs from the recorded version")
-    subprocess.run([sys.executable, "-m", "unittest", "-v", "test_screen"], check=True)
-    print("PASS: exact development receipts, paired decisions, intervals and five figures.")
+    subprocess.run([sys.executable, "-m", "unittest", "-v", "test_screen", "test_evidence"], check=True)
+    print("PASS: exact receipts, paired decisions, intervals, five figures, report and ledger.")
 
 
 if __name__ == "__main__":
