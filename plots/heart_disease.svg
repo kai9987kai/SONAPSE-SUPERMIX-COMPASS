@@ -1,0 +1,357 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="1320" height="957" viewBox="0 0 1320 957">
+  <title>Heart Disease · Accuracy by verification budget</title>
+  <desc>Budget B counts verified cells per row. Each method checks the same uniformly random cells. No learned selection.</desc>
+  <style>text{font-family:Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums}</style>
+  <rect x="0" y="0" width="1320" height="957" fill="#FFFFFF" />
+  <text x="36" y="36" fill="#4A6173" font-size="15" text-anchor="start" font-weight="700">SUPERMIX-COMPASS   /   PHASE 2   /   DEVELOPMENT ONLY</text>
+  <text x="36" y="85" fill="#142E43" font-size="37" text-anchor="start" font-weight="700">Heart Disease · Accuracy by verification budget</text>
+  <text x="36" y="119" fill="#4A6173" font-size="19" text-anchor="start" font-weight="400">Budget B counts verified cells per row. Each method checks the same uniformly random cells. No learned selection.</text>
+  <line x1="36" y1="905.000" x2="1284" y2="905.000" stroke="#D4DFE7" stroke-width="1" />
+  <text x="36" y="936" fill="#4A6173" font-size="15" text-anchor="start" font-weight="400">Source · receipts/headroom.json</text>
+  <text x="1284" y="936" fill="#4A6173" font-size="15" text-anchor="end" font-weight="400">Equal-weight seed means</text>
+  <line x1="36" y1="154.000" x2="86" y2="154.000" stroke="#3059A3" stroke-width="3" stroke-dasharray="8 4" />
+  <rect x="57" y="150" width="8" height="8" fill="#3059A3" />
+  <text x="99" y="160" fill="#3059A3" font-size="18" text-anchor="start" font-weight="700">No tags</text>
+  <line x1="287" y1="154.000" x2="337" y2="154.000" stroke="#007567" stroke-width="3" />
+  <circle cx="312" cy="154" r="5" fill="#007567" />
+  <text x="350" y="160" fill="#007567" font-size="18" text-anchor="start" font-weight="700">Oracle (tag-conditioned)</text>
+  <line x1="692" y1="154.000" x2="742" y2="154.000" stroke="#913F76" stroke-width="3" stroke-dasharray="2 5" />
+  <polygon points="717,148 711,159 723,159" fill="#913F76" />
+  <text x="755" y="160" fill="#913F76" font-size="18" text-anchor="start" font-weight="700">Masked (ignore drafts) · sensitivity</text>
+  <rect x="36" y="187" width="1248" height="38" fill="#EDF3F7" />
+  <text x="48" y="213" fill="#142E43" font-size="20" text-anchor="start" font-weight="700">Seen imputer · Tree</text>
+  <text x="1272" y="212" fill="#4A6173" font-size="17" text-anchor="end" font-weight="400">Mean accuracy (%)</text>
+  <text x="234" y="252" fill="#142E43" font-size="18" text-anchor="middle" font-weight="700">10% drafts</text>
+  <text x="108" y="405.0" fill="#4A6173" font-size="15" text-anchor="end" font-weight="400">76</text>
+  <line x1="119" y1="400.000" x2="426" y2="400.000" stroke="#D4DFE7" stroke-width="1" />
+  <text x="108" y="379.2" fill="#4A6173" font-size="15" text-anchor="end" font-weight="400">78</text>
+  <line x1="119" y1="374.200" x2="426" y2="374.200" stroke="#D4DFE7" stroke-width="1" />
+  <text x="108" y="353.4" fill="#4A6173" font-size="15" text-anchor="end" font-weight="400">80</text>
+  <line x1="119" y1="348.400" x2="426" y2="348.400" stroke="#D4DFE7" stroke-width="1" />
+  <text x="108" y="327.6" fill="#4A6173" font-size="15" text-anchor="end" font-weight="400">82</text>
+  <line x1="119" y1="322.600" x2="426" y2="322.600" stroke="#D4DFE7" stroke-width="1" />
+  <text x="108" y="301.8" fill="#4A6173" font-size="15" text-anchor="end" font-weight="400">84</text>
+  <line x1="119" y1="296.800" x2="426" y2="296.800" stroke="#D4DFE7" stroke-width="1" />
+  <text x="108" y="276.0" fill="#4A6173" font-size="15" text-anchor="end" font-weight="400">86</text>
+  <line x1="119" y1="271.000" x2="426" y2="271.000" stroke="#D4DFE7" stroke-width="1" />
+  <text x="44" y="430" fill="#4A6173" font-size="16" text-anchor="start" font-weight="700">B</text>
+  <text x="142" y="430" fill="#4A6173" font-size="16" text-anchor="middle" font-weight="700">0</text>
+  <text x="207" y="430" fill="#4A6173" font-size="16" text-anchor="middle" font-weight="700">1</text>
+  <text x="272" y="430" fill="#4A6173" font-size="16" text-anchor="middle" font-weight="700">2</text>
+  <text x="402" y="430" fill="#4A6173" font-size="16" text-anchor="middle" font-weight="700">4</text>
+  <line x1="36" y1="440.000" x2="432" y2="440.000" stroke="#D4DFE7" stroke-width="1" />
+  <text x="44" y="464" fill="#3059A3" font-size="16" text-anchor="start" font-weight="700">No tags</text>
+  <line x1="142" y1="316.497" x2="207" y2="314.416" stroke="#3059A3" stroke-width="2.6" stroke-dasharray="8 4" />
+  <line x1="207" y1="314.416" x2="272" y2="311.642" stroke="#3059A3" stroke-width="2.6" stroke-dasharray="8 4" />
+  <line x1="272" y1="311.642" x2="402" y2="309.561" stroke="#3059A3" stroke-width="2.6" stroke-dasharray="8 4" />
+  <rect x="138" y="312.497" width="8" height="8" fill="#3059A3" />
+  <text x="142" y="464" fill="#3059A3" font-size="16" text-anchor="middle" font-weight="400">82.47</text>
+  <rect x="203" y="310.416" width="8" height="8" fill="#3059A3" />
+  <text x="207" y="464" fill="#3059A3" font-size="16" text-anchor="middle" font-weight="400">82.63</text>
+  <rect x="268" y="307.642" width="8" height="8" fill="#3059A3" />
+  <text x="272" y="464" fill="#3059A3" font-size="16" text-anchor="middle" font-weight="400">82.85</text>
+  <rect x="398" y="305.561" width="8" height="8" fill="#3059A3" />
+  <text x="402" y="464" fill="#3059A3" font-size="16" text-anchor="middle" font-weight="400">83.01</text>
+  <text x="44" y="488" fill="#007567" font-size="16" text-anchor="start" font-weight="700">Oracle</text>
+  <line x1="142" y1="326.206" x2="207" y2="321.352" stroke="#007567" stroke-width="2.6" />
+  <line x1="207" y1="321.352" x2="272" y2="318.577" stroke="#007567" stroke-width="2.6" />
+  <line x1="272" y1="318.577" x2="402" y2="313.029" stroke="#007567" stroke-width="2.6" />
+  <circle cx="142" cy="326.206" r="5" fill="#007567" />
+  <text x="142" y="488" fill="#007567" font-size="16" text-anchor="middle" font-weight="400">81.72</text>
+  <circle cx="207" cy="321.352" r="5" fill="#007567" />
+  <text x="207" y="488" fill="#007567" font-size="16" text-anchor="middle" font-weight="400">82.10</text>
+  <circle cx="272" cy="318.577" r="5" fill="#007567" />
+  <text x="272" y="488" fill="#007567" font-size="16" text-anchor="middle" font-weight="400">82.31</text>
+  <circle cx="402" cy="313.029" r="5" fill="#007567" />
+  <text x="402" y="488" fill="#007567" font-size="16" text-anchor="middle" font-weight="400">82.74</text>
+  <text x="44" y="512" fill="#913F76" font-size="16" text-anchor="start" font-weight="700">Masked</text>
+  <line x1="142" y1="313.029" x2="207" y2="309.561" stroke="#913F76" stroke-width="2.6" stroke-dasharray="2 5" />
+  <line x1="207" y1="309.561" x2="272" y2="307.481" stroke="#913F76" stroke-width="2.6" stroke-dasharray="2 5" />
+  <line x1="272" y1="307.481" x2="402" y2="300.545" stroke="#913F76" stroke-width="2.6" stroke-dasharray="2 5" />
+  <polygon points="142,307.029 136,318.029 148,318.029" fill="#913F76" />
+  <text x="142" y="512" fill="#913F76" font-size="16" text-anchor="middle" font-weight="400">82.74</text>
+  <polygon points="207,303.561 201,314.561 213,314.561" fill="#913F76" />
+  <text x="207" y="512" fill="#913F76" font-size="16" text-anchor="middle" font-weight="400">83.01</text>
+  <polygon points="272,301.481 266,312.481 278,312.481" fill="#913F76" />
+  <text x="272" y="512" fill="#913F76" font-size="16" text-anchor="middle" font-weight="400">83.17</text>
+  <polygon points="402,294.545 396,305.545 408,305.545" fill="#913F76" />
+  <text x="402" y="512" fill="#913F76" font-size="16" text-anchor="middle" font-weight="400">83.71</text>
+  <text x="660" y="252" fill="#142E43" font-size="18" text-anchor="middle" font-weight="700">30% drafts · primary rate</text>
+  <text x="534" y="405.0" fill="#4A6173" font-size="15" text-anchor="end" font-weight="400">76</text>
+  <line x1="545" y1="400.000" x2="852" y2="400.000" stroke="#D4DFE7" stroke-width="1" />
+  <text x="534" y="379.2" fill="#4A6173" font-size="15" text-anchor="end" font-weight="400">78</text>
+  <line x1="545" y1="374.200" x2="852" y2="374.200" stroke="#D4DFE7" stroke-width="1" />
+  <text x="534" y="353.4" fill="#4A6173" font-size="15" text-anchor="end" font-weight="400">80</text>
+  <line x1="545" y1="348.400" x2="852" y2="348.400" stroke="#D4DFE7" stroke-width="1" />
+  <text x="534" y="327.6" fill="#4A6173" font-size="15" text-anchor="end" font-weight="400">82</text>
+  <line x1="545" y1="322.600" x2="852" y2="322.600" stroke="#D4DFE7" stroke-width="1" />
+  <text x="534" y="301.8" fill="#4A6173" font-size="15" text-anchor="end" font-weight="400">84</text>
+  <line x1="545" y1="296.800" x2="852" y2="296.800" stroke="#D4DFE7" stroke-width="1" />
+  <text x="534" y="276.0" fill="#4A6173" font-size="15" text-anchor="end" font-weight="400">86</text>
+  <line x1="545" y1="271.000" x2="852" y2="271.000" stroke="#D4DFE7" stroke-width="1" />
+  <text x="470" y="430" fill="#4A6173" font-size="16" text-anchor="start" font-weight="700">B</text>
+  <text x="568" y="430" fill="#4A6173" font-size="16" text-anchor="middle" font-weight="700">0</text>
+  <text x="633" y="430" fill="#4A6173" font-size="16" text-anchor="middle" font-weight="700">1</text>
+  <text x="698" y="430" fill="#4A6173" font-size="16" text-anchor="middle" font-weight="700">2</text>
+  <text x="828" y="430" fill="#4A6173" font-size="16" text-anchor="middle" font-weight="700">4</text>
+  <line x1="462" y1="440.000" x2="858" y2="440.000" stroke="#D4DFE7" stroke-width="1" />
+  <text x="470" y="464" fill="#3059A3" font-size="16" text-anchor="start" font-weight="700">No tags</text>
+  <line x1="568" y1="344.239" x2="633" y2="345.626" stroke="#3059A3" stroke-width="2.6" stroke-dasharray="8 4" />
+  <line x1="633" y1="345.626" x2="698" y2="337.997" stroke="#3059A3" stroke-width="2.6" stroke-dasharray="8 4" />
+  <line x1="698" y1="337.997" x2="828" y2="332.448" stroke="#3059A3" stroke-width="2.6" stroke-dasharray="8 4" />
+  <rect x="564" y="340.239" width="8" height="8" fill="#3059A3" />
+  <text x="568" y="464" fill="#3059A3" font-size="16" text-anchor="middle" font-weight="400">80.32</text>
+  <rect x="629" y="341.626" width="8" height="8" fill="#3059A3" />
+  <text x="633" y="464" fill="#3059A3" font-size="16" text-anchor="middle" font-weight="400">80.22</text>
+  <rect x="694" y="333.997" width="8" height="8" fill="#3059A3" />
+  <text x="698" y="464" fill="#3059A3" font-size="16" text-anchor="middle" font-weight="400">80.81</text>
+  <rect x="824" y="328.448" width="8" height="8" fill="#3059A3" />
+  <text x="828" y="464" fill="#3059A3" font-size="16" text-anchor="middle" font-weight="400">81.24</text>
+  <text x="470" y="488" fill="#007567" font-size="16" text-anchor="start" font-weight="700">Oracle</text>
+  <line x1="568" y1="337.997" x2="633" y2="337.303" stroke="#007567" stroke-width="2.6" />
+  <line x1="633" y1="337.303" x2="698" y2="327.594" stroke="#007567" stroke-width="2.6" />
+  <line x1="698" y1="327.594" x2="828" y2="326.206" stroke="#007567" stroke-width="2.6" />
+  <circle cx="568" cy="337.997" r="5" fill="#007567" />
+  <text x="568" y="488" fill="#007567" font-size="16" text-anchor="middle" font-weight="400">80.81</text>
+  <circle cx="633" cy="337.303" r="5" fill="#007567" />
+  <text x="633" y="488" fill="#007567" font-size="16" text-anchor="middle" font-weight="400">80.86</text>
+  <circle cx="698" cy="327.594" r="5" fill="#007567" />
+  <text x="698" y="488" fill="#007567" font-size="16" text-anchor="middle" font-weight="400">81.61</text>
+  <circle cx="828" cy="326.206" r="5" fill="#007567" />
+  <text x="828" y="488" fill="#007567" font-size="16" text-anchor="middle" font-weight="400">81.72</text>
+  <text x="470" y="512" fill="#913F76" font-size="16" text-anchor="start" font-weight="700">Masked</text>
+  <line x1="568" y1="330.368" x2="633" y2="332.448" stroke="#913F76" stroke-width="2.6" stroke-dasharray="2 5" />
+  <line x1="633" y1="332.448" x2="698" y2="324.819" stroke="#913F76" stroke-width="2.6" stroke-dasharray="2 5" />
+  <line x1="698" y1="324.819" x2="828" y2="319.271" stroke="#913F76" stroke-width="2.6" stroke-dasharray="2 5" />
+  <polygon points="568,324.368 562,335.368 574,335.368" fill="#913F76" />
+  <text x="568" y="512" fill="#913F76" font-size="16" text-anchor="middle" font-weight="400">81.40</text>
+  <polygon points="633,326.448 627,337.448 639,337.448" fill="#913F76" />
+  <text x="633" y="512" fill="#913F76" font-size="16" text-anchor="middle" font-weight="400">81.24</text>
+  <polygon points="698,318.819 692,329.819 704,329.819" fill="#913F76" />
+  <text x="698" y="512" fill="#913F76" font-size="16" text-anchor="middle" font-weight="400">81.83</text>
+  <polygon points="828,313.271 822,324.271 834,324.271" fill="#913F76" />
+  <text x="828" y="512" fill="#913F76" font-size="16" text-anchor="middle" font-weight="400">82.26</text>
+  <text x="1086" y="252" fill="#142E43" font-size="18" text-anchor="middle" font-weight="700">50% drafts</text>
+  <text x="960" y="405.0" fill="#4A6173" font-size="15" text-anchor="end" font-weight="400">76</text>
+  <line x1="971" y1="400.000" x2="1278" y2="400.000" stroke="#D4DFE7" stroke-width="1" />
+  <text x="960" y="379.2" fill="#4A6173" font-size="15" text-anchor="end" font-weight="400">78</text>
+  <line x1="971" y1="374.200" x2="1278" y2="374.200" stroke="#D4DFE7" stroke-width="1" />
+  <text x="960" y="353.4" fill="#4A6173" font-size="15" text-anchor="end" font-weight="400">80</text>
+  <line x1="971" y1="348.400" x2="1278" y2="348.400" stroke="#D4DFE7" stroke-width="1" />
+  <text x="960" y="327.6" fill="#4A6173" font-size="15" text-anchor="end" font-weight="400">82</text>
+  <line x1="971" y1="322.600" x2="1278" y2="322.600" stroke="#D4DFE7" stroke-width="1" />
+  <text x="960" y="301.8" fill="#4A6173" font-size="15" text-anchor="end" font-weight="400">84</text>
+  <line x1="971" y1="296.800" x2="1278" y2="296.800" stroke="#D4DFE7" stroke-width="1" />
+  <text x="960" y="276.0" fill="#4A6173" font-size="15" text-anchor="end" font-weight="400">86</text>
+  <line x1="971" y1="271.000" x2="1278" y2="271.000" stroke="#D4DFE7" stroke-width="1" />
+  <text x="896" y="430" fill="#4A6173" font-size="16" text-anchor="start" font-weight="700">B</text>
+  <text x="994" y="430" fill="#4A6173" font-size="16" text-anchor="middle" font-weight="700">0</text>
+  <text x="1059" y="430" fill="#4A6173" font-size="16" text-anchor="middle" font-weight="700">1</text>
+  <text x="1124" y="430" fill="#4A6173" font-size="16" text-anchor="middle" font-weight="700">2</text>
+  <text x="1254" y="430" fill="#4A6173" font-size="16" text-anchor="middle" font-weight="700">4</text>
+  <line x1="888" y1="440.000" x2="1284" y2="440.000" stroke="#D4DFE7" stroke-width="1" />
+  <text x="896" y="464" fill="#3059A3" font-size="16" text-anchor="start" font-weight="700">No tags</text>
+  <line x1="994" y1="372.674" x2="1059" y2="373.368" stroke="#3059A3" stroke-width="2.6" stroke-dasharray="8 4" />
+  <line x1="1059" y1="373.368" x2="1124" y2="361.577" stroke="#3059A3" stroke-width="2.6" stroke-dasharray="8 4" />
+  <line x1="1124" y1="361.577" x2="1254" y2="356.029" stroke="#3059A3" stroke-width="2.6" stroke-dasharray="8 4" />
+  <rect x="990" y="368.674" width="8" height="8" fill="#3059A3" />
+  <text x="994" y="464" fill="#3059A3" font-size="16" text-anchor="middle" font-weight="400">78.12</text>
+  <rect x="1055" y="369.368" width="8" height="8" fill="#3059A3" />
+  <text x="1059" y="464" fill="#3059A3" font-size="16" text-anchor="middle" font-weight="400">78.06</text>
+  <rect x="1120" y="357.577" width="8" height="8" fill="#3059A3" />
+  <text x="1124" y="464" fill="#3059A3" font-size="16" text-anchor="middle" font-weight="400">78.98</text>
+  <rect x="1250" y="352.029" width="8" height="8" fill="#3059A3" />
+  <text x="1254" y="464" fill="#3059A3" font-size="16" text-anchor="middle" font-weight="400">79.41</text>
+  <text x="896" y="488" fill="#007567" font-size="16" text-anchor="start" font-weight="700">Oracle</text>
+  <line x1="994" y1="374.755" x2="1059" y2="369.206" stroke="#007567" stroke-width="2.6" />
+  <line x1="1059" y1="369.206" x2="1124" y2="358.110" stroke="#007567" stroke-width="2.6" />
+  <line x1="1124" y1="358.110" x2="1254" y2="349.094" stroke="#007567" stroke-width="2.6" />
+  <circle cx="994" cy="374.755" r="5" fill="#007567" />
+  <text x="994" y="488" fill="#007567" font-size="16" text-anchor="middle" font-weight="400">77.96</text>
+  <circle cx="1059" cy="369.206" r="5" fill="#007567" />
+  <text x="1059" y="488" fill="#007567" font-size="16" text-anchor="middle" font-weight="400">78.39</text>
+  <circle cx="1124" cy="358.11" r="5" fill="#007567" />
+  <text x="1124" y="488" fill="#007567" font-size="16" text-anchor="middle" font-weight="400">79.25</text>
+  <circle cx="1254" cy="349.094" r="5" fill="#007567" />
+  <text x="1254" y="488" fill="#007567" font-size="16" text-anchor="middle" font-weight="400">79.95</text>
+  <text x="896" y="512" fill="#913F76" font-size="16" text-anchor="start" font-weight="700">Masked</text>
+  <line x1="994" y1="363.658" x2="1059" y2="356.723" stroke="#913F76" stroke-width="2.6" stroke-dasharray="2 5" />
+  <line x1="1059" y1="356.723" x2="1124" y2="340.077" stroke="#913F76" stroke-width="2.6" stroke-dasharray="2 5" />
+  <line x1="1124" y1="340.077" x2="1254" y2="342.852" stroke="#913F76" stroke-width="2.6" stroke-dasharray="2 5" />
+  <polygon points="994,357.658 988,368.658 1000,368.658" fill="#913F76" />
+  <text x="994" y="512" fill="#913F76" font-size="16" text-anchor="middle" font-weight="400">78.82</text>
+  <polygon points="1059,350.723 1053,361.723 1065,361.723" fill="#913F76" />
+  <text x="1059" y="512" fill="#913F76" font-size="16" text-anchor="middle" font-weight="400">79.35</text>
+  <polygon points="1124,334.077 1118,345.077 1130,345.077" fill="#913F76" />
+  <text x="1124" y="512" fill="#913F76" font-size="16" text-anchor="middle" font-weight="400">80.65</text>
+  <polygon points="1254,336.852 1248,347.852 1260,347.852" fill="#913F76" />
+  <text x="1254" y="512" fill="#913F76" font-size="16" text-anchor="middle" font-weight="400">80.43</text>
+  <rect x="36" y="543" width="1248" height="38" fill="#EDF3F7" />
+  <text x="48" y="569" fill="#142E43" font-size="20" text-anchor="start" font-weight="700">Unseen imputer · Naive Bayes</text>
+  <text x="1272" y="568" fill="#4A6173" font-size="17" text-anchor="end" font-weight="400">Mean accuracy (%)</text>
+  <text x="234" y="608" fill="#142E43" font-size="18" text-anchor="middle" font-weight="700">10% drafts</text>
+  <text x="108" y="761.0" fill="#4A6173" font-size="15" text-anchor="end" font-weight="400">76</text>
+  <line x1="119" y1="756.000" x2="426" y2="756.000" stroke="#D4DFE7" stroke-width="1" />
+  <text x="108" y="735.2" fill="#4A6173" font-size="15" text-anchor="end" font-weight="400">78</text>
+  <line x1="119" y1="730.200" x2="426" y2="730.200" stroke="#D4DFE7" stroke-width="1" />
+  <text x="108" y="709.4" fill="#4A6173" font-size="15" text-anchor="end" font-weight="400">80</text>
+  <line x1="119" y1="704.400" x2="426" y2="704.400" stroke="#D4DFE7" stroke-width="1" />
+  <text x="108" y="683.6" fill="#4A6173" font-size="15" text-anchor="end" font-weight="400">82</text>
+  <line x1="119" y1="678.600" x2="426" y2="678.600" stroke="#D4DFE7" stroke-width="1" />
+  <text x="108" y="657.8" fill="#4A6173" font-size="15" text-anchor="end" font-weight="400">84</text>
+  <line x1="119" y1="652.800" x2="426" y2="652.800" stroke="#D4DFE7" stroke-width="1" />
+  <text x="108" y="632.0" fill="#4A6173" font-size="15" text-anchor="end" font-weight="400">86</text>
+  <line x1="119" y1="627.000" x2="426" y2="627.000" stroke="#D4DFE7" stroke-width="1" />
+  <text x="44" y="786" fill="#4A6173" font-size="16" text-anchor="start" font-weight="700">B</text>
+  <text x="142" y="786" fill="#4A6173" font-size="16" text-anchor="middle" font-weight="700">0</text>
+  <text x="207" y="786" fill="#4A6173" font-size="16" text-anchor="middle" font-weight="700">1</text>
+  <text x="272" y="786" fill="#4A6173" font-size="16" text-anchor="middle" font-weight="700">2</text>
+  <text x="402" y="786" fill="#4A6173" font-size="16" text-anchor="middle" font-weight="700">4</text>
+  <line x1="36" y1="796.000" x2="432" y2="796.000" stroke="#D4DFE7" stroke-width="1" />
+  <text x="44" y="820" fill="#3059A3" font-size="16" text-anchor="start" font-weight="700">No tags</text>
+  <line x1="142" y1="664.868" x2="207" y2="665.561" stroke="#3059A3" stroke-width="2.6" stroke-dasharray="8 4" />
+  <line x1="207" y1="665.561" x2="272" y2="663.481" stroke="#3059A3" stroke-width="2.6" stroke-dasharray="8 4" />
+  <line x1="272" y1="663.481" x2="402" y2="660.013" stroke="#3059A3" stroke-width="2.6" stroke-dasharray="8 4" />
+  <rect x="138" y="660.868" width="8" height="8" fill="#3059A3" />
+  <text x="142" y="820" fill="#3059A3" font-size="16" text-anchor="middle" font-weight="400">83.06</text>
+  <rect x="203" y="661.561" width="8" height="8" fill="#3059A3" />
+  <text x="207" y="820" fill="#3059A3" font-size="16" text-anchor="middle" font-weight="400">83.01</text>
+  <rect x="268" y="659.481" width="8" height="8" fill="#3059A3" />
+  <text x="272" y="820" fill="#3059A3" font-size="16" text-anchor="middle" font-weight="400">83.17</text>
+  <rect x="398" y="656.013" width="8" height="8" fill="#3059A3" />
+  <text x="402" y="820" fill="#3059A3" font-size="16" text-anchor="middle" font-weight="400">83.44</text>
+  <text x="44" y="844" fill="#007567" font-size="16" text-anchor="start" font-weight="700">Oracle</text>
+  <line x1="142" y1="678.739" x2="207" y2="678.045" stroke="#007567" stroke-width="2.6" />
+  <line x1="207" y1="678.045" x2="272" y2="675.271" stroke="#007567" stroke-width="2.6" />
+  <line x1="272" y1="675.271" x2="402" y2="667.642" stroke="#007567" stroke-width="2.6" />
+  <circle cx="142" cy="678.739" r="5" fill="#007567" />
+  <text x="142" y="844" fill="#007567" font-size="16" text-anchor="middle" font-weight="400">81.99</text>
+  <circle cx="207" cy="678.045" r="5" fill="#007567" />
+  <text x="207" y="844" fill="#007567" font-size="16" text-anchor="middle" font-weight="400">82.04</text>
+  <circle cx="272" cy="675.271" r="5" fill="#007567" />
+  <text x="272" y="844" fill="#007567" font-size="16" text-anchor="middle" font-weight="400">82.26</text>
+  <circle cx="402" cy="667.642" r="5" fill="#007567" />
+  <text x="402" y="844" fill="#007567" font-size="16" text-anchor="middle" font-weight="400">82.85</text>
+  <text x="44" y="868" fill="#913F76" font-size="16" text-anchor="start" font-weight="700">Masked</text>
+  <line x1="142" y1="669.029" x2="207" y2="665.561" stroke="#913F76" stroke-width="2.6" stroke-dasharray="2 5" />
+  <line x1="207" y1="665.561" x2="272" y2="663.481" stroke="#913F76" stroke-width="2.6" stroke-dasharray="2 5" />
+  <line x1="272" y1="663.481" x2="402" y2="656.545" stroke="#913F76" stroke-width="2.6" stroke-dasharray="2 5" />
+  <polygon points="142,663.029 136,674.029 148,674.029" fill="#913F76" />
+  <text x="142" y="868" fill="#913F76" font-size="16" text-anchor="middle" font-weight="400">82.74</text>
+  <polygon points="207,659.561 201,670.561 213,670.561" fill="#913F76" />
+  <text x="207" y="868" fill="#913F76" font-size="16" text-anchor="middle" font-weight="400">83.01</text>
+  <polygon points="272,657.481 266,668.481 278,668.481" fill="#913F76" />
+  <text x="272" y="868" fill="#913F76" font-size="16" text-anchor="middle" font-weight="400">83.17</text>
+  <polygon points="402,650.545 396,661.545 408,661.545" fill="#913F76" />
+  <text x="402" y="868" fill="#913F76" font-size="16" text-anchor="middle" font-weight="400">83.71</text>
+  <text x="660" y="608" fill="#142E43" font-size="18" text-anchor="middle" font-weight="700">30% drafts · primary rate</text>
+  <text x="534" y="761.0" fill="#4A6173" font-size="15" text-anchor="end" font-weight="400">76</text>
+  <line x1="545" y1="756.000" x2="852" y2="756.000" stroke="#D4DFE7" stroke-width="1" />
+  <text x="534" y="735.2" fill="#4A6173" font-size="15" text-anchor="end" font-weight="400">78</text>
+  <line x1="545" y1="730.200" x2="852" y2="730.200" stroke="#D4DFE7" stroke-width="1" />
+  <text x="534" y="709.4" fill="#4A6173" font-size="15" text-anchor="end" font-weight="400">80</text>
+  <line x1="545" y1="704.400" x2="852" y2="704.400" stroke="#D4DFE7" stroke-width="1" />
+  <text x="534" y="683.6" fill="#4A6173" font-size="15" text-anchor="end" font-weight="400">82</text>
+  <line x1="545" y1="678.600" x2="852" y2="678.600" stroke="#D4DFE7" stroke-width="1" />
+  <text x="534" y="657.8" fill="#4A6173" font-size="15" text-anchor="end" font-weight="400">84</text>
+  <line x1="545" y1="652.800" x2="852" y2="652.800" stroke="#D4DFE7" stroke-width="1" />
+  <text x="534" y="632.0" fill="#4A6173" font-size="15" text-anchor="end" font-weight="400">86</text>
+  <line x1="545" y1="627.000" x2="852" y2="627.000" stroke="#D4DFE7" stroke-width="1" />
+  <text x="470" y="786" fill="#4A6173" font-size="16" text-anchor="start" font-weight="700">B</text>
+  <text x="568" y="786" fill="#4A6173" font-size="16" text-anchor="middle" font-weight="700">0</text>
+  <text x="633" y="786" fill="#4A6173" font-size="16" text-anchor="middle" font-weight="700">1</text>
+  <text x="698" y="786" fill="#4A6173" font-size="16" text-anchor="middle" font-weight="700">2</text>
+  <text x="828" y="786" fill="#4A6173" font-size="16" text-anchor="middle" font-weight="700">4</text>
+  <line x1="462" y1="796.000" x2="858" y2="796.000" stroke="#D4DFE7" stroke-width="1" />
+  <text x="470" y="820" fill="#3059A3" font-size="16" text-anchor="start" font-weight="700">No tags</text>
+  <line x1="568" y1="695.384" x2="633" y2="691.916" stroke="#3059A3" stroke-width="2.6" stroke-dasharray="8 4" />
+  <line x1="633" y1="691.916" x2="698" y2="689.142" stroke="#3059A3" stroke-width="2.6" stroke-dasharray="8 4" />
+  <line x1="698" y1="689.142" x2="828" y2="679.432" stroke="#3059A3" stroke-width="2.6" stroke-dasharray="8 4" />
+  <rect x="564" y="691.384" width="8" height="8" fill="#3059A3" />
+  <text x="568" y="820" fill="#3059A3" font-size="16" text-anchor="middle" font-weight="400">80.70</text>
+  <rect x="629" y="687.916" width="8" height="8" fill="#3059A3" />
+  <text x="633" y="820" fill="#3059A3" font-size="16" text-anchor="middle" font-weight="400">80.97</text>
+  <rect x="694" y="685.142" width="8" height="8" fill="#3059A3" />
+  <text x="698" y="820" fill="#3059A3" font-size="16" text-anchor="middle" font-weight="400">81.18</text>
+  <rect x="824" y="675.432" width="8" height="8" fill="#3059A3" />
+  <text x="828" y="820" fill="#3059A3" font-size="16" text-anchor="middle" font-weight="400">81.94</text>
+  <text x="470" y="844" fill="#007567" font-size="16" text-anchor="start" font-weight="700">Oracle</text>
+  <line x1="568" y1="698.852" x2="633" y2="699.545" stroke="#007567" stroke-width="2.6" />
+  <line x1="633" y1="699.545" x2="698" y2="690.529" stroke="#007567" stroke-width="2.6" />
+  <line x1="698" y1="690.529" x2="828" y2="683.594" stroke="#007567" stroke-width="2.6" />
+  <circle cx="568" cy="698.852" r="5" fill="#007567" />
+  <text x="568" y="844" fill="#007567" font-size="16" text-anchor="middle" font-weight="400">80.43</text>
+  <circle cx="633" cy="699.545" r="5" fill="#007567" />
+  <text x="633" y="844" fill="#007567" font-size="16" text-anchor="middle" font-weight="400">80.38</text>
+  <circle cx="698" cy="690.529" r="5" fill="#007567" />
+  <text x="698" y="844" fill="#007567" font-size="16" text-anchor="middle" font-weight="400">81.08</text>
+  <circle cx="828" cy="683.594" r="5" fill="#007567" />
+  <text x="828" y="844" fill="#007567" font-size="16" text-anchor="middle" font-weight="400">81.61</text>
+  <text x="470" y="868" fill="#913F76" font-size="16" text-anchor="start" font-weight="700">Masked</text>
+  <line x1="568" y1="686.368" x2="633" y2="688.448" stroke="#913F76" stroke-width="2.6" stroke-dasharray="2 5" />
+  <line x1="633" y1="688.448" x2="698" y2="680.819" stroke="#913F76" stroke-width="2.6" stroke-dasharray="2 5" />
+  <line x1="698" y1="680.819" x2="828" y2="675.271" stroke="#913F76" stroke-width="2.6" stroke-dasharray="2 5" />
+  <polygon points="568,680.368 562,691.368 574,691.368" fill="#913F76" />
+  <text x="568" y="868" fill="#913F76" font-size="16" text-anchor="middle" font-weight="400">81.40</text>
+  <polygon points="633,682.448 627,693.448 639,693.448" fill="#913F76" />
+  <text x="633" y="868" fill="#913F76" font-size="16" text-anchor="middle" font-weight="400">81.24</text>
+  <polygon points="698,674.819 692,685.819 704,685.819" fill="#913F76" />
+  <text x="698" y="868" fill="#913F76" font-size="16" text-anchor="middle" font-weight="400">81.83</text>
+  <polygon points="828,669.271 822,680.271 834,680.271" fill="#913F76" />
+  <text x="828" y="868" fill="#913F76" font-size="16" text-anchor="middle" font-weight="400">82.26</text>
+  <text x="1086" y="608" fill="#142E43" font-size="18" text-anchor="middle" font-weight="700">50% drafts</text>
+  <text x="960" y="761.0" fill="#4A6173" font-size="15" text-anchor="end" font-weight="400">76</text>
+  <line x1="971" y1="756.000" x2="1278" y2="756.000" stroke="#D4DFE7" stroke-width="1" />
+  <text x="960" y="735.2" fill="#4A6173" font-size="15" text-anchor="end" font-weight="400">78</text>
+  <line x1="971" y1="730.200" x2="1278" y2="730.200" stroke="#D4DFE7" stroke-width="1" />
+  <text x="960" y="709.4" fill="#4A6173" font-size="15" text-anchor="end" font-weight="400">80</text>
+  <line x1="971" y1="704.400" x2="1278" y2="704.400" stroke="#D4DFE7" stroke-width="1" />
+  <text x="960" y="683.6" fill="#4A6173" font-size="15" text-anchor="end" font-weight="400">82</text>
+  <line x1="971" y1="678.600" x2="1278" y2="678.600" stroke="#D4DFE7" stroke-width="1" />
+  <text x="960" y="657.8" fill="#4A6173" font-size="15" text-anchor="end" font-weight="400">84</text>
+  <line x1="971" y1="652.800" x2="1278" y2="652.800" stroke="#D4DFE7" stroke-width="1" />
+  <text x="960" y="632.0" fill="#4A6173" font-size="15" text-anchor="end" font-weight="400">86</text>
+  <line x1="971" y1="627.000" x2="1278" y2="627.000" stroke="#D4DFE7" stroke-width="1" />
+  <text x="896" y="786" fill="#4A6173" font-size="16" text-anchor="start" font-weight="700">B</text>
+  <text x="994" y="786" fill="#4A6173" font-size="16" text-anchor="middle" font-weight="700">0</text>
+  <text x="1059" y="786" fill="#4A6173" font-size="16" text-anchor="middle" font-weight="700">1</text>
+  <text x="1124" y="786" fill="#4A6173" font-size="16" text-anchor="middle" font-weight="700">2</text>
+  <text x="1254" y="786" fill="#4A6173" font-size="16" text-anchor="middle" font-weight="700">4</text>
+  <line x1="888" y1="796.000" x2="1284" y2="796.000" stroke="#D4DFE7" stroke-width="1" />
+  <text x="896" y="820" fill="#3059A3" font-size="16" text-anchor="start" font-weight="700">No tags</text>
+  <line x1="994" y1="712.723" x2="1059" y2="711.335" stroke="#3059A3" stroke-width="2.6" stroke-dasharray="8 4" />
+  <line x1="1059" y1="711.335" x2="1124" y2="708.561" stroke="#3059A3" stroke-width="2.6" stroke-dasharray="8 4" />
+  <line x1="1124" y1="708.561" x2="1254" y2="699.545" stroke="#3059A3" stroke-width="2.6" stroke-dasharray="8 4" />
+  <rect x="990" y="708.723" width="8" height="8" fill="#3059A3" />
+  <text x="994" y="820" fill="#3059A3" font-size="16" text-anchor="middle" font-weight="400">79.35</text>
+  <rect x="1055" y="707.335" width="8" height="8" fill="#3059A3" />
+  <text x="1059" y="820" fill="#3059A3" font-size="16" text-anchor="middle" font-weight="400">79.46</text>
+  <rect x="1120" y="704.561" width="8" height="8" fill="#3059A3" />
+  <text x="1124" y="820" fill="#3059A3" font-size="16" text-anchor="middle" font-weight="400">79.68</text>
+  <rect x="1250" y="695.545" width="8" height="8" fill="#3059A3" />
+  <text x="1254" y="820" fill="#3059A3" font-size="16" text-anchor="middle" font-weight="400">80.38</text>
+  <text x="896" y="844" fill="#007567" font-size="16" text-anchor="start" font-weight="700">Oracle</text>
+  <line x1="994" y1="729.368" x2="1059" y2="723.126" stroke="#007567" stroke-width="2.6" />
+  <line x1="1059" y1="723.126" x2="1124" y2="713.416" stroke="#007567" stroke-width="2.6" />
+  <line x1="1124" y1="713.416" x2="1254" y2="708.561" stroke="#007567" stroke-width="2.6" />
+  <circle cx="994" cy="729.368" r="5" fill="#007567" />
+  <text x="994" y="844" fill="#007567" font-size="16" text-anchor="middle" font-weight="400">78.06</text>
+  <circle cx="1059" cy="723.126" r="5" fill="#007567" />
+  <text x="1059" y="844" fill="#007567" font-size="16" text-anchor="middle" font-weight="400">78.55</text>
+  <circle cx="1124" cy="713.416" r="5" fill="#007567" />
+  <text x="1124" y="844" fill="#007567" font-size="16" text-anchor="middle" font-weight="400">79.30</text>
+  <circle cx="1254" cy="708.561" r="5" fill="#007567" />
+  <text x="1254" y="844" fill="#007567" font-size="16" text-anchor="middle" font-weight="400">79.68</text>
+  <text x="896" y="868" fill="#913F76" font-size="16" text-anchor="start" font-weight="700">Masked</text>
+  <line x1="994" y1="719.658" x2="1059" y2="712.723" stroke="#913F76" stroke-width="2.6" stroke-dasharray="2 5" />
+  <line x1="1059" y1="712.723" x2="1124" y2="696.077" stroke="#913F76" stroke-width="2.6" stroke-dasharray="2 5" />
+  <line x1="1124" y1="696.077" x2="1254" y2="698.852" stroke="#913F76" stroke-width="2.6" stroke-dasharray="2 5" />
+  <polygon points="994,713.658 988,724.658 1000,724.658" fill="#913F76" />
+  <text x="994" y="868" fill="#913F76" font-size="16" text-anchor="middle" font-weight="400">78.82</text>
+  <polygon points="1059,706.723 1053,717.723 1065,717.723" fill="#913F76" />
+  <text x="1059" y="868" fill="#913F76" font-size="16" text-anchor="middle" font-weight="400">79.35</text>
+  <polygon points="1124,690.077 1118,701.077 1130,701.077" fill="#913F76" />
+  <text x="1124" y="868" fill="#913F76" font-size="16" text-anchor="middle" font-weight="400">80.65</text>
+  <polygon points="1254,692.852 1248,703.852 1260,703.852" fill="#913F76" />
+  <text x="1254" y="868" fill="#913F76" font-size="16" text-anchor="middle" font-weight="400">80.43</text>
+</svg>
