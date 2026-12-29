@@ -1,0 +1,235 @@
+{
+  "upstream": {
+    "repo": "https://github.com/kai9987kai/SONAPSE-SUPERMIX-OUTBOUND",
+    "commit": "9ca9427e2799584725f055c08c8dfe703bed9f8c",
+    "manifests_sha256": {
+      "configs/datasets_manifest.json": "2938b4b1848acd42a7bc8573a835cfd1c7e1b22872f85c613d7f855810fb51af",
+      "v2/configs/datasets_manifest_v2.json": "1433773b01bb01e8ae6172dc37ba44a8d26c3169142833ad04ea975299160650"
+    }
+  },
+  "datasets": {
+    "adult": {
+      "name": "Adult Census Income (UCI ID 2)",
+      "uci_id": 2,
+      "doi": "10.24432/C5XW20",
+      "licence": "CC BY 4.0 (UCI Machine Learning Repository)",
+      "source_page": "https://archive.ics.uci.edu/dataset/2/adult",
+      "target": "income (>50K = 1, <=50K = 0)",
+      "features": [
+        "age",
+        "workclass",
+        "education_num",
+        "marital_status",
+        "occupation",
+        "relationship",
+        "race",
+        "sex",
+        "capital_gain",
+        "capital_loss",
+        "hours_per_week",
+        "native_country"
+      ],
+      "numeric": [
+        0,
+        2,
+        8,
+        9,
+        10
+      ],
+      "dropped_columns": [
+        "fnlwgt",
+        "education"
+      ],
+      "files": {
+        "adult.data": {
+          "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/adult/adult.data",
+          "bytes": 3974305,
+          "sha256": "5b00264637dbfec36bdeaab5676b0b309ff9eb788d63554ca0a249491c86603d",
+          "rows": 32561
+        },
+        "adult.test": {
+          "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/adult/adult.test",
+          "bytes": 2003153,
+          "sha256": "a2a9044bc167a35b2361efbabec64e89d69ce82d9790d2980119aac5fd7e9c05",
+          "rows": 16281,
+          "header_lines": 1
+        }
+      },
+      "rows": 48842,
+      "positive": 11687,
+      "missing_cells": 6465,
+      "table_sha256": "9e13ae876e491200948b750aa8a48939f5bb9ddd6cc0ad11de0b8985dabc8bd9"
+    },
+    "heart_disease": {
+      "name": "Heart Disease (UCI ID 45, 4-hospital cohort)",
+      "uci_id": 45,
+      "doi": "10.24432/C52P4X",
+      "licence": "CC BY 4.0 (UCI Machine Learning Repository)",
+      "source_page": "https://archive.ics.uci.edu/dataset/45/heart+disease",
+      "target": "num > 0 (binary presence of heart disease)",
+      "features": [
+        "age",
+        "sex",
+        "cp",
+        "trestbps",
+        "chol",
+        "fbs",
+        "restecg",
+        "thalach",
+        "exang",
+        "oldpeak",
+        "slope",
+        "ca",
+        "thal"
+      ],
+      "numeric": [
+        0,
+        3,
+        4,
+        7,
+        9
+      ],
+      "dropped_columns": [],
+      "archive": {
+        "url": "https://archive.ics.uci.edu/static/public/45/heart+disease.zip",
+        "filename": "heart_disease.zip",
+        "bytes": 128894,
+        "sha256": "b17cd273da9ce1caa4710fce80227ea454d4dbf9fcbc8e6a9121672751563adc"
+      },
+      "members": {
+        "processed.cleveland.data": {
+          "rows": 303,
+          "sha256": "a74b7efa387bc9d108d7d0115d831fe9b414b29ae7124f331b622b4efa0427c8"
+        },
+        "processed.va.data": {
+          "rows": 200,
+          "sha256": "e7c93d8d0d2acdadfa4c5e8de768e2191e7f618b952e29623f1f0d5949ff6b8f"
+        },
+        "processed.hungarian.data": {
+          "rows": 294,
+          "sha256": "d1ad108f785768cd3d7e82dc522e6f5a61eea93cccfb3a46ee8076f73fc3d796"
+        },
+        "processed.switzerland.data": {
+          "rows": 123,
+          "sha256": "834a405ccf5b66ab4056bb77794adc8df0b7125186454c0a1d002d33c6c3b314"
+        }
+      },
+      "rows": 920,
+      "positive": 509,
+      "missing_cells": 1759,
+      "table_sha256": "41e36b0276d9615d82e4dc16a4d9f510ef6b0ef9251f8d8a5472a09d5b0ebe06"
+    },
+    "online_shoppers": {
+      "name": "Online Shoppers Purchasing Intention (UCI ID 468)",
+      "uci_id": 468,
+      "doi": "10.24432/C5F88Q",
+      "licence": "CC BY 4.0 (UCI Machine Learning Repository)",
+      "source_page": "https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset",
+      "target": "Revenue == 'TRUE' (1) vs 'FALSE' (0)",
+      "features": [
+        "Administrative",
+        "Administrative_Duration",
+        "Informational",
+        "Informational_Duration",
+        "ProductRelated",
+        "ProductRelated_Duration",
+        "BounceRates",
+        "ExitRates",
+        "PageValues",
+        "SpecialDay",
+        "OperatingSystems",
+        "Browser",
+        "Region",
+        "TrafficType",
+        "VisitorType",
+        "Weekend"
+      ],
+      "numeric": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "dropped_columns": [
+        "Month"
+      ],
+      "archive": {
+        "url": "https://archive.ics.uci.edu/static/public/468/online+shoppers+purchasing+intention+dataset.zip",
+        "filename": "online_shoppers.zip",
+        "bytes": 1072219,
+        "sha256": "2972e6184d3ad7beaaa831d9fc2b059dc3ee29df69d1ec593c466a5cd8485d14"
+      },
+      "members": {
+        "online_shoppers_intention.csv": {
+          "rows": 12330,
+          "sha256": "b3055ee355f59134d851d32641183cb4a8b45def7124d2f50442a042f358e0d9"
+        }
+      },
+      "rows": 12330,
+      "positive": 1908,
+      "missing_cells": 0,
+      "table_sha256": "12bf2dd9a6a1fd4d7d72d9c9462fa127bae52f87de18f5828a28f94673b9f407"
+    },
+    "wine_quality": {
+      "name": "Wine Quality (UCI ID 186, white + red)",
+      "uci_id": 186,
+      "doi": "10.24432/C56S3T",
+      "licence": "CC BY 4.0 (UCI Machine Learning Repository)",
+      "source_page": "https://archive.ics.uci.edu/dataset/186/wine+quality",
+      "target": "quality >= 6 (1) vs < 6 (0)",
+      "features": [
+        "fixed acidity",
+        "volatile acidity",
+        "citric acid",
+        "residual sugar",
+        "chlorides",
+        "free sulfur dioxide",
+        "total sulfur dioxide",
+        "density",
+        "pH",
+        "sulphates",
+        "alcohol"
+      ],
+      "numeric": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dropped_columns": [],
+      "archive": {
+        "url": "https://archive.ics.uci.edu/static/public/186/wine+quality.zip",
+        "filename": "wine_quality.zip",
+        "bytes": 91353,
+        "sha256": "3ed56667f4b828242bd732d7d1dd7f2861e54432239d7fa63877014cbb0304d4"
+      },
+      "members": {
+        "winequality-white.csv": {
+          "rows": 4898,
+          "sha256": "76c3f809815c17c07212622f776311faeb31e87610d52c26d87d6e361b169836"
+        },
+        "winequality-red.csv": {
+          "rows": 1599,
+          "sha256": "4a402cf041b025d4566d954c3b9ba8635a3a8a01e039005d97d6a710278cf05e"
+        }
+      },
+      "rows": 6497,
+      "positive": 4113,
+      "missing_cells": 0,
+      "table_sha256": "8c0544a31d88fc20e0a025835637154d334c7a510692f145ed140c799c1edeeb"
+    }
+  }
+}

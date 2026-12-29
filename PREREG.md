@@ -1,0 +1,29 @@
+# Phase 2 development protocol · SUPERMIX-COMPASS
+
+**Status at freeze** — development screen only. This file is committed before fitting either decision head or computing a development accuracy. The brief places the confirmatory preregistration after this screen. Nothing here authorizes a sealed run.
+
+## Advance rule
+
+At **30% drafts, B = 0**, compute oracle accuracy minus no-tag accuracy in percentage points on each development panel, averaged equally across the ten corruption seeds with the **seen** generator. The brief gives one threshold for four datasets without specifying pooling. Use the unweighted mean of the four panel differences as the gate, before rounding. Report all four differences and how many individually clear 3.00 pp. If the mean is below **+3.00 pp**, stop. No alternate generator, rate, budget, metric, classifier, or subset can rescue a failure. Intervals are descriptive and do not move this point-estimate rule.
+
+## Population and separation
+
+Use [the development manifest](data_sources.json). Combine the available UCI files within each panel for development, retaining OUTBOUND's targets and feature selections. These are new development partitions, separate from the historical shift comparisons. Adult predicts income above 50K, Heart predicts a positive disease code, Shoppers predicts Revenue and Wine predicts quality of at least 6. No labels are used to split, encode, corrupt or choose checks.
+
+Group identical retained feature vectors, excluding the target. Assign a whole group by the SHA-256 of UTF-8 tab-separated dataset name, split key 1729 and ordered canonical features. The first 8 bytes interpreted as a big-endian integer modulo 100 select imputer fit (0–19), decision fit (20–79), or development evaluation (80–99). Keep all row multiplicities. Original missing values keep a separate code, are never drafted, and are ineligible for a check. No missing true value is invented.
+
+The imputer partition alone sets the shared encoding. Use up to eight equal-frequency numeric bins (distinct internal octile edges, including a minimum edge if tied, equality in the lower bin) and the observed categorical vocabulary with an unknown bucket. Classifiers consume one-hot codes. Predictions for numeric cells map to an observed median representative of the predicted bin. Check outcomes restore the original value before classification at the same resolution.
+
+## Paired experiment
+
+- Corruption seeds 1101–1110, independent of split assignment. At 10%, 30%, 50% of eligible cells per row, stochastically round the count and choose a uniform subset without replacement. Reuse latent random orders and rounding draws across rates. Count imputed cells as drafts even when the prediction matches. Record raw-value changes and changes after encoding.
+- Train one weak depth-2 classification tree per column (minimum leaf 10, seed 1729 plus column index) to predict its code from other columns on the imputer fit only. Hide **all** selected cells before any imputation and never feed predictions back. Train the decision heads using the tree drafts only. Hold out a separate family of Laplace-smoothed categorical naive Bayes imputers fitted on the imputer partition. Use it only to replace development evaluation cells, keeping the same masks, heads and checks. No generator receives the outcome or its target column as a predictor.
+- For each seed and rate fit one regularized logistic classifier per arm on the same corrupted decision rows with no checks. Fixed L2, C = 1, L-BFGS, tolerance 1e-8, maximum 1000 iterations, intercept, threshold 0.5. No checkpoint search, hyperparameter sweep, class reweighting, or test adaptation. The oracle adds per-value draft offsets to the shared value design using true provenance. The no-tag arm is its nested restriction with all draft offsets fixed to zero. This favors the oracle in capacity. A matched-width sensitivity arm suppresses draft values entirely, with one coefficient per value as in the no-tag arm. These are screening tools, not the eventual competitive benchmark.
+- At B = 0, 1, 2, 4 reveal a prefix of a **second independent uniform ordering** of eligible cells, the same in every arm and both generator conditions. Each query costs one even if the cell was genuine or the imputation exact. Verified cells become evidence for the oracle and masking control. The blind arm sees only displayed values. Labels are used for fitting and scoring only. All curves beyond the primary point are diagnostic.
+- Report paired ordinary accuracy, paired wins and losses, row counts, split and source hashes, seeds and implementation commit. For a descriptive 95% interval resample independent seed indices and evaluation feature groups with replacement, keeping all rows per drawn group and corresponding arms paired. Use 4,000 crossed draws, percentile endpoints, bootstrap seed 48100 plus panel index. Average corresponding panel draws for a descriptive macro interval. This conditions on the observed split and trained heads. It does not estimate retraining or new-domain variation.
+
+## Conditional next stage
+
+Only a pass leads to a separate, committed Phase 3 registration. Bank Marketing is excluded by the [overlap audit](AUDIT.md). The whole replacement panel would have to be screened before registration. No sealed data enter this screen.
+
+The [brief](BRIEF.md) fixes H1 at recovery of at least 70% of the oracle gain at B = 0, H2 at +3 pp over the strongest non-oracle at B = 2, and H3 at loss of at least half the gain under shuffled trust. Each needs three of four sealed datasets. H2 also requires positive lower bounds on qualifying gains and no loss worse than one point. H1 and H2 must persist with an unseen generator. The proposed CPU and 64 KB limit, matched controls, ten seeds, paired bootstrap, Holm adjustment and clean replay remain confirmatory requirements. Development data cannot satisfy any of those hypotheses.
