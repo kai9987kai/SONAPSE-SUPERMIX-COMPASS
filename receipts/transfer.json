@@ -1,0 +1,570 @@
+{
+  "audited_rows": 225,
+  "baseline_wins_all_clean_split_means": true,
+  "both_clean_ood_retention_minima_met": false,
+  "commit": "92dc0384c98627bc4270691b444c4caee59bd450",
+  "config": {
+    "baseline_implementation": "Elman tanh recurrent head despite the arm name",
+    "estimated_bytes_from_registry": {
+      "byte_matched_gru": 5612,
+      "native_ceiling": 5612,
+      "recon_transfer": 6236
+    },
+    "headline_regime": "clean",
+    "manifests": {
+      "calibration": {
+        "episodes": 256,
+        "seed": 3003
+      },
+      "sealed_test_id": {
+        "episodes": 512,
+        "seed": 5005
+      },
+      "sealed_test_ood_class": {
+        "episodes": 512,
+        "seed": 7007
+      },
+      "sealed_test_ood_layout": {
+        "episodes": 512,
+        "seed": 6006
+      },
+      "train_enc1": {
+        "episodes": 2000,
+        "seed": 1001
+      },
+      "train_enc2": {
+        "episodes": 2000,
+        "seed": 2002
+      },
+      "validation": {
+        "episodes": 512,
+        "seed": 4004
+      }
+    },
+    "max_steps": 24,
+    "ood_minimum_pct": 70,
+    "quoted_bytes_from_readme": {
+      "byte_matched_gru": 5292,
+      "native_ceiling": 5292,
+      "recon_transfer": 5916
+    },
+    "retention": "100 * total recon_transfer successes / total native_ceiling successes",
+    "seeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ]
+  },
+  "evidence": "Published per-seed registry reaggregation. No episode replay or retraining.",
+  "registry_rows": 675,
+  "repository": "https://github.com/kai9987kai/SONAPSE-SUPERMIX-TRANSFER",
+  "results": {
+    "sealed_test_id": {
+      "clean": {
+        "baseline_minus_transfer_pp": 28.359375,
+        "retention_pct": 65.80645161290323,
+        "success_pct": {
+          "byte_matched_gru": 60.234375,
+          "native_ceiling": 48.4375,
+          "recon_transfer": 31.875
+        },
+        "successes_by_seed": {
+          "byte_matched_gru": [
+            314,
+            323,
+            292,
+            314,
+            299
+          ],
+          "native_ceiling": [
+            207,
+            236,
+            263,
+            201,
+            333
+          ],
+          "recon_transfer": [
+            166,
+            137,
+            163,
+            107,
+            243
+          ]
+        }
+      },
+      "delay_1": {
+        "baseline_minus_transfer_pp": 16.1328125,
+        "retention_pct": 80.55797733217088,
+        "success_pct": {
+          "byte_matched_gru": 52.2265625,
+          "native_ceiling": 44.8046875,
+          "recon_transfer": 36.09375
+        },
+        "successes_by_seed": {
+          "byte_matched_gru": [
+            283,
+            275,
+            238,
+            287,
+            254
+          ],
+          "native_ceiling": [
+            209,
+            224,
+            251,
+            166,
+            297
+          ],
+          "recon_transfer": [
+            204,
+            162,
+            186,
+            120,
+            252
+          ]
+        }
+      },
+      "inverted_col": {
+        "baseline_minus_transfer_pp": 13.2421875,
+        "retention_pct": 55.66750629722922,
+        "success_pct": {
+          "byte_matched_gru": 30.5078125,
+          "native_ceiling": 31.015625,
+          "recon_transfer": 17.265625
+        },
+        "successes_by_seed": {
+          "byte_matched_gru": [
+            186,
+            155,
+            113,
+            213,
+            114
+          ],
+          "native_ceiling": [
+            89,
+            238,
+            209,
+            97,
+            161
+          ],
+          "recon_transfer": [
+            107,
+            68,
+            139,
+            60,
+            68
+          ]
+        }
+      },
+      "noise_10": {
+        "baseline_minus_transfer_pp": 14.8046875,
+        "retention_pct": 90.05586592178771,
+        "success_pct": {
+          "byte_matched_gru": 46.2890625,
+          "native_ceiling": 34.9609375,
+          "recon_transfer": 31.484375
+        },
+        "successes_by_seed": {
+          "byte_matched_gru": [
+            187,
+            265,
+            222,
+            272,
+            239
+          ],
+          "native_ceiling": [
+            131,
+            167,
+            208,
+            152,
+            237
+          ],
+          "recon_transfer": [
+            154,
+            136,
+            197,
+            114,
+            205
+          ]
+        }
+      },
+      "noise_5": {
+        "baseline_minus_transfer_pp": 20.625,
+        "retention_pct": 81.51875571820678,
+        "success_pct": {
+          "byte_matched_gru": 55.4296875,
+          "native_ceiling": 42.6953125,
+          "recon_transfer": 34.8046875
+        },
+        "successes_by_seed": {
+          "byte_matched_gru": [
+            249,
+            313,
+            258,
+            324,
+            275
+          ],
+          "native_ceiling": [
+            164,
+            216,
+            255,
+            173,
+            285
+          ],
+          "recon_transfer": [
+            176,
+            153,
+            204,
+            110,
+            248
+          ]
+        }
+      }
+    },
+    "sealed_test_ood_class": {
+      "clean": {
+        "baseline_minus_transfer_pp": 10.0390625,
+        "retention_pct": 65.47945205479452,
+        "success_pct": {
+          "byte_matched_gru": 19.375,
+          "native_ceiling": 14.2578125,
+          "recon_transfer": 9.3359375
+        },
+        "successes_by_seed": {
+          "byte_matched_gru": [
+            162,
+            101,
+            73,
+            86,
+            74
+          ],
+          "native_ceiling": [
+            40,
+            66,
+            68,
+            71,
+            120
+          ],
+          "recon_transfer": [
+            59,
+            55,
+            62,
+            3,
+            60
+          ]
+        }
+      },
+      "delay_1": {
+        "baseline_minus_transfer_pp": 12.6171875,
+        "retention_pct": 94.66666666666667,
+        "success_pct": {
+          "byte_matched_gru": 29.2578125,
+          "native_ceiling": 17.578125,
+          "recon_transfer": 16.640625
+        },
+        "successes_by_seed": {
+          "byte_matched_gru": [
+            231,
+            137,
+            131,
+            153,
+            97
+          ],
+          "native_ceiling": [
+            117,
+            102,
+            63,
+            65,
+            103
+          ],
+          "recon_transfer": [
+            139,
+            65,
+            99,
+            14,
+            109
+          ]
+        }
+      },
+      "inverted_col": {
+        "baseline_minus_transfer_pp": -0.9375,
+        "retention_pct": 35.43543543543544,
+        "success_pct": {
+          "byte_matched_gru": 3.671875,
+          "native_ceiling": 13.0078125,
+          "recon_transfer": 4.609375
+        },
+        "successes_by_seed": {
+          "byte_matched_gru": [
+            46,
+            13,
+            2,
+            14,
+            19
+          ],
+          "native_ceiling": [
+            33,
+            119,
+            62,
+            72,
+            47
+          ],
+          "recon_transfer": [
+            89,
+            2,
+            6,
+            12,
+            9
+          ]
+        }
+      },
+      "noise_10": {
+        "baseline_minus_transfer_pp": 8.9453125,
+        "retention_pct": 77.46031746031746,
+        "success_pct": {
+          "byte_matched_gru": 18.4765625,
+          "native_ceiling": 12.3046875,
+          "recon_transfer": 9.53125
+        },
+        "successes_by_seed": {
+          "byte_matched_gru": [
+            162,
+            85,
+            37,
+            125,
+            64
+          ],
+          "native_ceiling": [
+            93,
+            70,
+            96,
+            20,
+            36
+          ],
+          "recon_transfer": [
+            90,
+            62,
+            66,
+            1,
+            25
+          ]
+        }
+      },
+      "noise_5": {
+        "baseline_minus_transfer_pp": 9.5703125,
+        "retention_pct": 68.45238095238095,
+        "success_pct": {
+          "byte_matched_gru": 18.5546875,
+          "native_ceiling": 13.125,
+          "recon_transfer": 8.984375
+        },
+        "successes_by_seed": {
+          "byte_matched_gru": [
+            164,
+            99,
+            59,
+            84,
+            69
+          ],
+          "native_ceiling": [
+            85,
+            78,
+            82,
+            43,
+            48
+          ],
+          "recon_transfer": [
+            77,
+            62,
+            58,
+            4,
+            29
+          ]
+        }
+      }
+    },
+    "sealed_test_ood_layout": {
+      "clean": {
+        "baseline_minus_transfer_pp": 15.0390625,
+        "retention_pct": 63.16489361702128,
+        "success_pct": {
+          "byte_matched_gru": 33.59375,
+          "native_ceiling": 29.375,
+          "recon_transfer": 18.5546875
+        },
+        "successes_by_seed": {
+          "byte_matched_gru": [
+            165,
+            169,
+            164,
+            199,
+            163
+          ],
+          "native_ceiling": [
+            140,
+            147,
+            144,
+            118,
+            203
+          ],
+          "recon_transfer": [
+            114,
+            79,
+            106,
+            63,
+            113
+          ]
+        }
+      },
+      "delay_1": {
+        "baseline_minus_transfer_pp": 9.6875,
+        "retention_pct": 72.56198347107438,
+        "success_pct": {
+          "byte_matched_gru": 26.8359375,
+          "native_ceiling": 23.6328125,
+          "recon_transfer": 17.1484375
+        },
+        "successes_by_seed": {
+          "byte_matched_gru": [
+            130,
+            142,
+            142,
+            139,
+            134
+          ],
+          "native_ceiling": [
+            108,
+            114,
+            127,
+            89,
+            167
+          ],
+          "recon_transfer": [
+            105,
+            84,
+            104,
+            57,
+            89
+          ]
+        }
+      },
+      "inverted_col": {
+        "baseline_minus_transfer_pp": 6.2890625,
+        "retention_pct": 91.15853658536585,
+        "success_pct": {
+          "byte_matched_gru": 17.96875,
+          "native_ceiling": 12.8125,
+          "recon_transfer": 11.6796875
+        },
+        "successes_by_seed": {
+          "byte_matched_gru": [
+            124,
+            92,
+            59,
+            131,
+            54
+          ],
+          "native_ceiling": [
+            38,
+            102,
+            78,
+            54,
+            56
+          ],
+          "recon_transfer": [
+            80,
+            37,
+            102,
+            55,
+            25
+          ]
+        }
+      },
+      "noise_10": {
+        "baseline_minus_transfer_pp": 8.8671875,
+        "retention_pct": 94.44444444444444,
+        "success_pct": {
+          "byte_matched_gru": 29.453125,
+          "native_ceiling": 21.796875,
+          "recon_transfer": 20.5859375
+        },
+        "successes_by_seed": {
+          "byte_matched_gru": [
+            106,
+            176,
+            154,
+            160,
+            158
+          ],
+          "native_ceiling": [
+            51,
+            109,
+            125,
+            99,
+            174
+          ],
+          "recon_transfer": [
+            91,
+            101,
+            123,
+            72,
+            140
+          ]
+        }
+      },
+      "noise_5": {
+        "baseline_minus_transfer_pp": 12.265625,
+        "retention_pct": 77.66714082503556,
+        "success_pct": {
+          "byte_matched_gru": 33.59375,
+          "native_ceiling": 27.4609375,
+          "recon_transfer": 21.328125
+        },
+        "successes_by_seed": {
+          "byte_matched_gru": [
+            147,
+            190,
+            174,
+            181,
+            168
+          ],
+          "native_ceiling": [
+            115,
+            145,
+            140,
+            106,
+            197
+          ],
+          "recon_transfer": [
+            113,
+            111,
+            122,
+            68,
+            132
+          ]
+        }
+      }
+    }
+  },
+  "sha256": {
+    "PREREGISTRATION.md": "9f7014ddaeb7367d515843dac37b3596a2d5ec85d0dabe9e78214021d4b62ab0",
+    "README.md": "eede827d96dcae1a7fe31612916021d574556c407df8e85b06ff6d35d5fe6c88",
+    "VERDICT.md": "14b5321ba53ff95877aec480c7aac62e747aedfeb718407e3901a078a1c5efe4",
+    "manifests/SHA256SUMS.json": "7affc65e8341f927cdcaf82c7cae52145060a004baa23c3ee2f9c06140fc5168",
+    "manifests/calibration.json": "c126709604aaaba03f1e47d3776c94f441f9cf1b2743c57a8c551b3886cc4f7c",
+    "manifests/sealed_test_id.json": "79248dfeeb62fa06fc2db14a20924f5626300159b7bd452f751ff459405b08d6",
+    "manifests/sealed_test_ood_class.json": "216bd264cdf4d6c454acddcf40e1650944e27adfd400b9f7896cd92a6c6e76d1",
+    "manifests/sealed_test_ood_layout.json": "ba88b9a089b1ab48875a7b2746f90d2362c9c1a5236781655fa0725d9ad5f420",
+    "manifests/train_enc1.json": "2203e5d66c6d92c9a8d45cb4d62007fcbb44af7960974d2f752a3b32827357f2",
+    "manifests/train_enc2.json": "bfde40cceaf6927d45a2dc423e39d261edb4fa66365367b0bd0318b3f1275acd",
+    "manifests/validation.json": "26689667584a8726e3a88e5b013cf50716df6d6a4835d868b58415f4e00245d2",
+    "results/sealed_results_registry.json": "d4084ccffbb47d94abc4e0c8c6e4979c6cf94c140f7af846a240ee5fb2b2195e",
+    "src/eval_utils.py": "8d48b915f4220d0433ffd25d0a98c5db60eac4913096dcbf95bcc316c4401378",
+    "src/generate_manifests.py": "cba1db5a0469d5210d6a6efefc78368ecd59f9d628b54a05fa48c9535ccc1d70",
+    "src/models.py": "2035bf23eded2c75c1294306045e1979a2f1592e6b3f1adf496594bc9073e347",
+    "src/task_env.py": "771803d5276bbdc8e2fa5e45353c27d3b9c6b7eb06772204ede5487e5de0e886",
+    "src/train_and_eval.py": "6412e69e490bf4cc59c37c72081076ed9aa26864cbde10c13ec2384914fac2be"
+  }
+}

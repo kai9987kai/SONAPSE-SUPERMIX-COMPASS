@@ -1,0 +1,241 @@
+{
+  "commits": {
+    "Supermix": "09fbca973d83a404550fbb85d61ab7b5ad4fc061",
+    "supermix-expanse": "1227254ec554296e8247b2a51a0faaf48da43aa2",
+    "supermix-v91": "9ea711e3964882fb4ad11691f41c3e928c0d4e18"
+  },
+  "expanse": {
+    "config": {
+      "ablation_gen": false,
+      "ablations": "all",
+      "batch": 8,
+      "seq": 128
+    },
+    "evidence": "Differences of reported token-weighted dev losses after inference rewiring.",
+    "nats_per_reply_token": {
+      "bio": {
+        "common_rows": 0,
+        "covered_rows": 0,
+        "loss_common": {
+          "real": null,
+          "rewired": null,
+          "rewired_minus_real": null
+        },
+        "loss_covered": {
+          "real": null,
+          "rewired": null,
+          "rewired_minus_real": null
+        },
+        "rows": 76
+      },
+      "code": {
+        "common_rows": 0,
+        "covered_rows": 77,
+        "loss_common": {
+          "real": null,
+          "rewired": null,
+          "rewired_minus_real": null
+        },
+        "loss_covered": {
+          "real": 4.005557136506591,
+          "rewired": 4.074648625416694,
+          "rewired_minus_real": 0.06909148891010286
+        },
+        "rows": 79
+      },
+      "connectome": {
+        "common_rows": 37,
+        "covered_rows": 99,
+        "loss_common": {
+          "real": 0.5709049559575813,
+          "rewired": 0.5917424834627256,
+          "rewired_minus_real": 0.020837527505144338
+        },
+        "loss_covered": {
+          "real": 0.6080982973817264,
+          "rewired": 0.6259771436162395,
+          "rewired_minus_real": 0.01787884623451308
+        },
+        "rows": 100
+      },
+      "fly": {
+        "common_rows": 62,
+        "covered_rows": 62,
+        "loss_common": {
+          "real": 1.1982710282129931,
+          "rewired": 1.2290464441286741,
+          "rewired_minus_real": 0.030775415915681004
+        },
+        "loss_covered": {
+          "real": 1.1982710282129931,
+          "rewired": 1.2290464441286741,
+          "rewired_minus_real": 0.030775415915681004
+        },
+        "rows": 62
+      },
+      "replay": {
+        "common_rows": 100,
+        "covered_rows": 100,
+        "loss_common": {
+          "real": 0.41822783593138163,
+          "rewired": 0.43679536735264846,
+          "rewired_minus_real": 0.018567531421266825
+        },
+        "loss_covered": {
+          "real": 0.41822783593138163,
+          "rewired": 0.43679536735264846,
+          "rewired_minus_real": 0.018567531421266825
+        },
+        "rows": 100
+      }
+    },
+    "null": {
+      "abs_spectral_radius": 0.8999986716681064,
+      "edge_overlap_with_real": 0.071816,
+      "in_degree_changed_types": 0,
+      "null": "stratified_by_source_sign_and_role_value_carried_with_target",
+      "null_seed": 0,
+      "value_sign_matches_source": true
+    },
+    "seed": 2026
+  },
+  "sources": {
+    "A_replies.jsonl": {
+      "sha256": "8013c32896b87cb211c814e21c431598854ef045f477d56204081e58af8e09f1",
+      "url": "https://raw.githubusercontent.com/kai9987kai/Supermix/09fbca973d83a404550fbb85d61ab7b5ad4fc061/output/v91_malecns/A_replies.jsonl"
+    },
+    "A_replies.run.json": {
+      "sha256": "60cb27cc3f81e46cfb514c733c121c3e004dfed252fe501f30b621c9eec1ac36",
+      "url": "https://raw.githubusercontent.com/kai9987kai/Supermix/09fbca973d83a404550fbb85d61ab7b5ad4fc061/output/v91_malecns/A_replies.run.json"
+    },
+    "B_replies.jsonl": {
+      "sha256": "af430ae40f622594a4770e74d6005e627d56c92f4a47120f8a543ce6a03f4709",
+      "url": "https://raw.githubusercontent.com/kai9987kai/Supermix/09fbca973d83a404550fbb85d61ab7b5ad4fc061/output/v91_malecns/B_replies.jsonl"
+    },
+    "README.md": {
+      "sha256": "3d18c8c0aade13b7e305b010ae1e5e2416c26dc37988c2dc9f289edf39b640f4",
+      "url": "https://huggingface.co/Kai9987kai/supermix-expanse/resolve/1227254ec554296e8247b2a51a0faaf48da43aa2/README.md"
+    },
+    "V64_LOSS_VERSUS_QUALITY.md": {
+      "sha256": "6247aff733877a6208eb857971502834357e3ff1a1c676bcbc1d4a0453fdade6",
+      "url": "https://raw.githubusercontent.com/kai9987kai/Supermix/09fbca973d83a404550fbb85d61ab7b5ad4fc061/docs/V64_LOSS_VERSUS_QUALITY.md"
+    },
+    "V91_MALECNS_CONNECTOME.md": {
+      "sha256": "ab8a0229e5c5ccfe71cfb91946454609bda1303a1f1ce7e962b2588982bcb913",
+      "url": "https://raw.githubusercontent.com/kai9987kai/Supermix/09fbca973d83a404550fbb85d61ab7b5ad4fc061/docs/V91_MALECNS_CONNECTOME.md"
+    },
+    "cmp_A_vs_B.json": {
+      "sha256": "3ceb5ec28c84f656547dfba9f9de6c8b2bdde8177e022d0be9ff2581bd373c12",
+      "url": "https://raw.githubusercontent.com/kai9987kai/Supermix/09fbca973d83a404550fbb85d61ab7b5ad4fc061/output/v91_malecns/cmp_A_vs_B.json"
+    },
+    "eval_expanse.py": {
+      "sha256": "f2d1499ad45aa5737684eb9a6e85ea7f5624c26b80596e5c7278adc69482af90",
+      "url": "https://huggingface.co/Kai9987kai/supermix-expanse/resolve/1227254ec554296e8247b2a51a0faaf48da43aa2/code/expanse/eval_expanse.py"
+    },
+    "eval_report.json": {
+      "sha256": "a03cd47e3f53d10ba275f4cf9cc6119b9d4725613fdbb13c630054efe9527eb6",
+      "url": "https://huggingface.co/Kai9987kai/supermix-expanse/resolve/1227254ec554296e8247b2a51a0faaf48da43aa2/eval_report.json"
+    },
+    "v91-README.md": {
+      "sha256": "ddfa6fd0a91b894b602c3098b5e61ca5dfae269ee3d0ac808cf93b29f108a1fd",
+      "url": "https://huggingface.co/Kai9987kai/supermix-v91/resolve/9ea711e3964882fb4ad11691f41c3e928c0d4e18/README.md"
+    }
+  },
+  "v64": {
+    "checkpoints": [
+      "step 5,500",
+      "step ~10,000"
+    ],
+    "dev_loss": [
+      1.0762,
+      0.991
+    ],
+    "evidence": "Ratio of rounded published means. Prompt-level data and seed unavailable in note.",
+    "fold_change": 5.428571428571428,
+    "judged_novel": [
+      "5 of 8",
+      "1 of 6"
+    ],
+    "mean_verbatim_rate": [
+      0.14,
+      0.76
+    ],
+    "seed": null,
+    "too_short": [
+      "2 of 10",
+      "4 of 10"
+    ]
+  },
+  "v91": {
+    "all_draws": {
+      "accuracy_delta": -0.007936507936507936,
+      "baseline_correct": 594,
+      "baseline_only_correct": 7,
+      "candidate_correct": 589,
+      "candidate_only_correct": 2,
+      "mcnemar_exact_two_sided_p": 0.1796875,
+      "n": 630
+    },
+    "duplicate_draws": 2,
+    "evaluation": {
+      "checkpoint_trained_on": "datasets/v89/v89_combined.jsonl",
+      "corpus": null,
+      "generator_fingerprint": "3b99a446cd533be9bc5f8ae57d1310b4",
+      "legacy_max_new_tokens": 40,
+      "max_new_tokens": 96,
+      "novel_requested": 630,
+      "seed": 65,
+      "seen_requested": 0,
+      "seen_skipped": "not requested",
+      "shared_rng": false,
+      "tasks": [
+        "arithmetic",
+        "percent",
+        "average",
+        "algebra_one_step",
+        "word_problem",
+        "multiplication",
+        "division",
+        "sequence",
+        "two_step",
+        "force",
+        "acceleration",
+        "momentum",
+        "kinetic_energy",
+        "work",
+        "power",
+        "voltage",
+        "electrical_power",
+        "wave_speed",
+        "molarity",
+        "combination",
+        "arithmetic_series",
+        "code_loop_add",
+        "code_loop_subtract",
+        "code_list_sum",
+        "code_list_extreme",
+        "code_index",
+        "code_conditional",
+        "code_divmod",
+        "code_nested_loop",
+        "code_while_accumulate"
+      ],
+      "tolerance": 1e-06
+    },
+    "evidence": "Rescored parsed numbers in matched reply logs. A is real, B is rewired.",
+    "sha256_after_lf_to_crlf": {
+      "A": "54ef169e41463f627f4a51d5698b5f2e10c8c80bc2acba601a75a035e6dfb07d",
+      "B": "68dd25be169bf2d07b6fda99e256f98eb07eb9029eb1e6a9548d274bfdcb7113"
+    },
+    "training_seed": 57,
+    "unique_inputs": {
+      "accuracy_delta": -0.007961783439490446,
+      "baseline_correct": 592,
+      "baseline_only_correct": 7,
+      "candidate_correct": 587,
+      "candidate_only_correct": 2,
+      "mcnemar_exact_two_sided_p": 0.1796875,
+      "n": 628
+    }
+  }
+}

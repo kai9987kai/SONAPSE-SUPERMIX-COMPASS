@@ -1,0 +1,6 @@
+/sources/
+/.cache/
+/work/
+__pycache__/
+*.pyc
+.venv/

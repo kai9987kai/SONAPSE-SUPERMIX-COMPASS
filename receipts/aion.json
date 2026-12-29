@@ -1,0 +1,158 @@
+{
+  "commit": "597c9daec944cf2bd0b48355bc81cc34de7a48e0",
+  "config": {
+    "axon_seq_len": 128,
+    "axon_steps": 120,
+    "epochs": 10,
+    "null_graphs": 30,
+    "profile": "pilot",
+    "resource_lambdas": {
+      "energy": 0.015,
+      "memory": 0.015,
+      "risk": 0.12,
+      "time": 0.03
+    },
+    "seeds": [
+      7,
+      19,
+      31,
+      43,
+      59
+    ],
+    "test_episodes": 256,
+    "train_episodes": 240,
+    "val_episodes": 128,
+    "version": "1.0.0"
+  },
+  "evidence_level": "Arithmetic reconstruction from per-seed summaries and intervention counts",
+  "experiment": "E01",
+  "input_sha256": {
+    "SHA256SUMS": "74bbcd13b8cc05f55f1cc6bdec7f08aa460b91bd326c7526d8622038cf6db6f1",
+    "baselines/e01_baselines.py": "72ded8fe84e43915ef5c0ef04fcabda5cfc2e4aff2c6f293136fd2a0b96f47c8",
+    "configs/pilot.json": "4742f7c400e1a675c87d5460a4f45f346a6dce6e37e5366bdcd062aafe9bbd1b",
+    "evidence/E01_metacontrol_pilot.json": "006e6fb8ad6d48c7435a409f4eabd6d1911252f2f7496e8816710ba8da381d86",
+    "experiments/e01_metacontrol.py": "40c0fa626fd8180ddf824376ea43942c6976a45924cc837f4decc9fd25e2d5f7",
+    "src/aion/core/metacontroller.py": "a7d34e7d497870ee83a5360974c370ab179c88333b9c84c800b33e7b197c35ff",
+    "src/aion/datasets/envs.py": "516951f8bb6a625638db2be62c55a90192be594f2e2b6e8b0047d71d5c8a2eac",
+    "src/aion/nexus/resources.py": "d2f4b25e955fa09ce88de1e1734a318891ac8f53bc7cc158051a6c4ac87357df"
+  },
+  "learned_minus_static_pp": -28.046875,
+  "limits": "No retraining, episode-level replay, hardware measurement or matched-success saving.",
+  "modeled_mac_savings_pct": 69.12335161305161,
+  "regime": "mixed_corruption",
+  "repository": "https://github.com/kai9987kai/SONAPSE-SUPERMIX-AION",
+  "systems": {
+    "AION_LearnedValue": {
+      "by_seed": {
+        "19": {
+          "controller_macs": 10602240,
+          "episodes": 256,
+          "intervention_macs": 38308872,
+          "steps": 5020,
+          "total_macs": 121580632,
+          "trunk_macs": 72669520,
+          "wins": 192
+        },
+        "31": {
+          "controller_macs": 11943360,
+          "episodes": 256,
+          "intervention_macs": 33295744,
+          "steps": 5655,
+          "total_macs": 127100884,
+          "trunk_macs": 81861780,
+          "wins": 162
+        },
+        "43": {
+          "controller_macs": 11816640,
+          "episodes": 256,
+          "intervention_macs": 50037800,
+          "steps": 5595,
+          "total_macs": 142847660,
+          "trunk_macs": 80993220,
+          "wins": 169
+        },
+        "59": {
+          "controller_macs": 12059520,
+          "episodes": 256,
+          "intervention_macs": 9712400,
+          "steps": 5710,
+          "total_macs": 104429880,
+          "trunk_macs": 82657960,
+          "wins": 154
+        },
+        "7": {
+          "controller_macs": 11592768,
+          "episodes": 256,
+          "intervention_macs": 25609800,
+          "steps": 5489,
+          "total_macs": 116661332,
+          "trunk_macs": 79458764,
+          "wins": 165
+        }
+      },
+      "episodes": 1280,
+      "mean_macs_per_episode": 478609.678125,
+      "success": 0.6578125,
+      "wins": 842
+    },
+    "B3_StaticEnsemble": {
+      "by_seed": {
+        "19": {
+          "controller_macs": 0,
+          "episodes": 256,
+          "intervention_macs": 339990672,
+          "steps": 3633,
+          "total_macs": 392581980,
+          "trunk_macs": 52591308,
+          "wins": 240
+        },
+        "31": {
+          "controller_macs": 0,
+          "episodes": 256,
+          "intervention_macs": 341113680,
+          "steps": 3645,
+          "total_macs": 393878700,
+          "trunk_macs": 52765020,
+          "wins": 241
+        },
+        "43": {
+          "controller_macs": 0,
+          "episodes": 256,
+          "intervention_macs": 336434480,
+          "steps": 3595,
+          "total_macs": 388475700,
+          "trunk_macs": 52041220,
+          "wins": 241
+        },
+        "59": {
+          "controller_macs": 0,
+          "episodes": 256,
+          "intervention_macs": 358894640,
+          "steps": 3835,
+          "total_macs": 414410100,
+          "trunk_macs": 55515460,
+          "wins": 240
+        },
+        "7": {
+          "controller_macs": 0,
+          "episodes": 256,
+          "intervention_macs": 341862352,
+          "steps": 3653,
+          "total_macs": 394743180,
+          "trunk_macs": 52880828,
+          "wins": 239
+        }
+      },
+      "episodes": 1280,
+      "mean_macs_per_episode": 1550070.046875,
+      "success": 0.93828125,
+      "wins": 1201
+    }
+  },
+  "test_environment_seeds": {
+    "count": 256,
+    "first": 2000000,
+    "shared_across_training_seeds": true,
+    "stride": 1
+  }
+}

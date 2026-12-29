@@ -1,0 +1,2731 @@
+{
+  "commit": "5bcd742c8f2aef5173b2564b1329c70cfb350933",
+  "evidence": "Independent inference from published learned bytes and locked histories. All actions of both histories must match the supplied reference. No retraining.",
+  "source": "https://github.com/kai9987kai/SONAPSE-SUPERMIX-COUNTERPOINT",
+  "v2": {
+    "accuracy": {
+      "adaptive": 0.15225694444444443,
+      "predictive": 0.13541666666666666,
+      "targeted": 0.23802083333333332
+    },
+    "complete_by_seed_and_shift": {
+      "113": {
+        "adaptive": {
+          "chain": 26,
+          "interrupt": 125,
+          "transfer": 0
+        },
+        "predictive": {
+          "chain": 26,
+          "interrupt": 125,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 115,
+          "interrupt": 170,
+          "transfer": 0
+        }
+      },
+      "127": {
+        "adaptive": {
+          "chain": 55,
+          "interrupt": 83,
+          "transfer": 0
+        },
+        "predictive": {
+          "chain": 102,
+          "interrupt": 117,
+          "transfer": 96
+        },
+        "targeted": {
+          "chain": 55,
+          "interrupt": 104,
+          "transfer": 0
+        }
+      },
+      "139": {
+        "adaptive": {
+          "chain": 109,
+          "interrupt": 24,
+          "transfer": 200
+        },
+        "predictive": {
+          "chain": 21,
+          "interrupt": 0,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 137,
+          "interrupt": 100,
+          "transfer": 249
+        }
+      },
+      "151": {
+        "adaptive": {
+          "chain": 41,
+          "interrupt": 55,
+          "transfer": 0
+        },
+        "predictive": {
+          "chain": 52,
+          "interrupt": 115,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 41,
+          "interrupt": 55,
+          "transfer": 0
+        }
+      },
+      "163": {
+        "adaptive": {
+          "chain": 50,
+          "interrupt": 32,
+          "transfer": 0
+        },
+        "predictive": {
+          "chain": 50,
+          "interrupt": 32,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 50,
+          "interrupt": 32,
+          "transfer": 0
+        }
+      },
+      "179": {
+        "adaptive": {
+          "chain": 0,
+          "interrupt": 33,
+          "transfer": 0
+        },
+        "predictive": {
+          "chain": 28,
+          "interrupt": 96,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 28,
+          "interrupt": 96,
+          "transfer": 0
+        }
+      },
+      "193": {
+        "adaptive": {
+          "chain": 57,
+          "interrupt": 93,
+          "transfer": 0
+        },
+        "predictive": {
+          "chain": 29,
+          "interrupt": 60,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 246,
+          "interrupt": 99,
+          "transfer": 384
+        }
+      },
+      "211": {
+        "adaptive": {
+          "chain": 120,
+          "interrupt": 251,
+          "transfer": 0
+        },
+        "predictive": {
+          "chain": 120,
+          "interrupt": 251,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 120,
+          "interrupt": 251,
+          "transfer": 0
+        }
+      },
+      "223": {
+        "adaptive": {
+          "chain": 121,
+          "interrupt": 117,
+          "transfer": 143
+        },
+        "predictive": {
+          "chain": 48,
+          "interrupt": 96,
+          "transfer": 96
+        },
+        "targeted": {
+          "chain": 95,
+          "interrupt": 66,
+          "transfer": 143
+        }
+      },
+      "239": {
+        "adaptive": {
+          "chain": 0,
+          "interrupt": 19,
+          "transfer": 0
+        },
+        "predictive": {
+          "chain": 0,
+          "interrupt": 0,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 40,
+          "interrupt": 66,
+          "transfer": 0
+        }
+      }
+    },
+    "complete_pairs": {
+      "adaptive": 1754,
+      "predictive": 1560,
+      "targeted": 2742
+    },
+    "config": "configs/challenge-v2.json",
+    "contrasts": {
+      "adaptive": {
+        "losses": 1,
+        "targeted_minus_control_pp": 8.57638888888889,
+        "ties": 3,
+        "wins": 6
+      },
+      "predictive": {
+        "losses": 2,
+        "targeted_minus_control_pp": 10.260416666666666,
+        "ties": 3,
+        "wins": 5
+      }
+    },
+    "controller_bytes": 476,
+    "locked": {
+      "key": 58319073,
+      "n": 384
+    },
+    "primary_budget": 16,
+    "registered_gate": {
+      "absolute": 0.9,
+      "bytes": 512,
+      "gain": 0.1,
+      "id_loss": 0.02,
+      "unknown_loss": 0.02
+    },
+    "seed_pairs_per_arm": 11520,
+    "seeds": [
+      113,
+      127,
+      139,
+      151,
+      163,
+      179,
+      193,
+      211,
+      223,
+      239
+    ],
+    "sha256": {
+      "PROTOCOL-v2.md": "7c7f89861eb5978e96d859387b4db354d0b32fd55ef20775d765469f66cea2dd",
+      "configs/challenge-v2.json": "26421b40802732ffaf345da04daaab9da983182883106865a2aa61fd125c2335",
+      "configs/freeze-v2.json": "aeb5021066f5b5680dd41a785f906f207452ab9e99ee391e374251f64489b366",
+      "runs/v2/113/16/adaptive.cpt": "133c17624b7525c1a36003c833b351102339582c628456d8c95f389d7c119681",
+      "runs/v2/113/16/predictive.cpt": "133c17624b7525c1a36003c833b351102339582c628456d8c95f389d7c119681",
+      "runs/v2/113/16/targeted.cpt": "3f7f97c1ce07c39b05cf0a825f0ac3bde67f86aa4742f917c7915d7cf41a3c14",
+      "runs/v2/127/16/adaptive.cpt": "5864f42adc02b1e6b4a2411873d66ec65c521ebcab1dd90a62b93a7f09c5af7a",
+      "runs/v2/127/16/predictive.cpt": "d37994989858450df2fc73a6fd8c6c6295e42a17db622b7026a938aa2d9cdaed",
+      "runs/v2/127/16/targeted.cpt": "106e1cb2c8d9442531974cd1e4cfbf51c6166d1618407b6716d699aaf1916060",
+      "runs/v2/139/16/adaptive.cpt": "d8936b8743b6dbe798cb3e137e9460119df1ce0f1b516203028a0fc8e2db7413",
+      "runs/v2/139/16/predictive.cpt": "a2ee31902ee70ff6e04a104b3ebf074af46d28221112ba116a8bcf2924ff219b",
+      "runs/v2/139/16/targeted.cpt": "7a7493a61cae261a7d9555a7c90aedeb14908502dd6a5c6b891f9b70a8793704",
+      "runs/v2/151/16/adaptive.cpt": "6265b34221226bc7705639258061fded2bca189bc5b7d057a8fb4fd7981f4371",
+      "runs/v2/151/16/predictive.cpt": "36006b821983051ebbb74b378d0ec414fdd89de5bb1c420a770e82106fe1f928",
+      "runs/v2/151/16/targeted.cpt": "6265b34221226bc7705639258061fded2bca189bc5b7d057a8fb4fd7981f4371",
+      "runs/v2/163/16/adaptive.cpt": "4d966521f4a6bbd2c456406df292898b83feefcc7c256ec345e37247eaab3717",
+      "runs/v2/163/16/predictive.cpt": "4d966521f4a6bbd2c456406df292898b83feefcc7c256ec345e37247eaab3717",
+      "runs/v2/163/16/targeted.cpt": "4d966521f4a6bbd2c456406df292898b83feefcc7c256ec345e37247eaab3717",
+      "runs/v2/179/16/adaptive.cpt": "9905a966043e1bfaea3013fbf6d38d4d4c63176e5ef64e92ef7e78a4375ec840",
+      "runs/v2/179/16/predictive.cpt": "302e2c9b1998adbf2ccb18237c338e0d659fab7716d4cfd24683727f32cac11c",
+      "runs/v2/179/16/targeted.cpt": "302e2c9b1998adbf2ccb18237c338e0d659fab7716d4cfd24683727f32cac11c",
+      "runs/v2/193/16/adaptive.cpt": "71accf84fec43d967f834c753e2aebef76f6acdf0e57057a2f0ae759417d9047",
+      "runs/v2/193/16/predictive.cpt": "e9c04564d3698c72d8651e349415ad2e7a3133d757fd9e1fab29fec946e1b801",
+      "runs/v2/193/16/targeted.cpt": "b85eef8fc72b87a12a2394b8fd04921e568b7589e3a6188a428bddd83f701146",
+      "runs/v2/211/16/adaptive.cpt": "95cc633655d8fa4065f554d021668c3db474ecf20b7109a69a6c6950524e110e",
+      "runs/v2/211/16/predictive.cpt": "728c369a326f0041e1e00773203d446369f9df2791aeec2ee45aa390a0e8f926",
+      "runs/v2/211/16/targeted.cpt": "95cc633655d8fa4065f554d021668c3db474ecf20b7109a69a6c6950524e110e",
+      "runs/v2/223/16/adaptive.cpt": "692b0e9212e02ba9dbd8fcc79fe5d1b1a2dab5eed2715b2d215dcd5745468c5f",
+      "runs/v2/223/16/predictive.cpt": "5459099e5ad3a3882adb5d6e3ac5c8957e69792d26c7f678b4a89e4f73bc645c",
+      "runs/v2/223/16/targeted.cpt": "08111b79e6e79b80396676dd56eab7b66735b22850643a1688c51043d6222117",
+      "runs/v2/239/16/adaptive.cpt": "228e9c4540c62da0107f22ef5ccb6a950fe5547c1a0972f840b4c8d355c1a3de",
+      "runs/v2/239/16/predictive.cpt": "02c19780e30719ab6e7ab31a55dfde57e0794d0f400351b9a9472e1d3a5d191a",
+      "runs/v2/239/16/targeted.cpt": "c2ceb2fa44d45045f2421fe42ec3723f4f6cd1b04deedc567aeeadecb7fd70f9",
+      "runs/v2/locked.json.gz": "825ccbf1f4166473421576a8b19ba74b9ddea11c7d6f1d6457978a152e1b8de6",
+      "runs/v2/receipt.json": "601ce845f6dea8f98b954f9e0f964a09f00d8ed4d2f6d2f326ddf99e602e76a3",
+      "runs/v2/reference.cpt": "4cd65164026dafb8994b93d8cec84b7d18ee8e79729fba582be6b7b1c1586239"
+    },
+    "targeted_meets_absolute_floor": false
+  },
+  "v3": {
+    "accuracy": {
+      "predictive": 0.15552734375,
+      "random": 0.18322102864583334,
+      "targeted": 0.9927229817708333,
+      "weighted": 0.9932014973958333
+    },
+    "complete_by_seed_and_shift": {
+      "10001": {
+        "predictive": {
+          "chain": 258,
+          "interrupt": 329,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 64,
+          "interrupt": 264,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10002": {
+        "predictive": {
+          "chain": 322,
+          "interrupt": 566,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 652,
+          "interrupt": 831,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10003": {
+        "predictive": {
+          "chain": 134,
+          "interrupt": 673,
+          "transfer": 254
+        },
+        "random": {
+          "chain": 314,
+          "interrupt": 536,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10004": {
+        "predictive": {
+          "chain": 66,
+          "interrupt": 130,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 124,
+          "interrupt": 263,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10005": {
+        "predictive": {
+          "chain": 139,
+          "interrupt": 512,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 343,
+          "interrupt": 142,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10006": {
+        "predictive": {
+          "chain": 69,
+          "interrupt": 0,
+          "transfer": 258
+        },
+        "random": {
+          "chain": 593,
+          "interrupt": 111,
+          "transfer": 1030
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10007": {
+        "predictive": {
+          "chain": 767,
+          "interrupt": 1279,
+          "transfer": 510
+        },
+        "random": {
+          "chain": 645,
+          "interrupt": 1021,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10008": {
+        "predictive": {
+          "chain": 208,
+          "interrupt": 145,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 0,
+          "interrupt": 0,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10009": {
+        "predictive": {
+          "chain": 139,
+          "interrupt": 512,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 456,
+          "interrupt": 813,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10010": {
+        "predictive": {
+          "chain": 925,
+          "interrupt": 1140,
+          "transfer": 766
+        },
+        "random": {
+          "chain": 257,
+          "interrupt": 793,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10011": {
+        "predictive": {
+          "chain": 656,
+          "interrupt": 491,
+          "transfer": 766
+        },
+        "random": {
+          "chain": 120,
+          "interrupt": 365,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10012": {
+        "predictive": {
+          "chain": 1145,
+          "interrupt": 256,
+          "transfer": 2048
+        },
+        "random": {
+          "chain": 1392,
+          "interrupt": 778,
+          "transfer": 2048
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10013": {
+        "predictive": {
+          "chain": 270,
+          "interrupt": 728,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 705,
+          "interrupt": 617,
+          "transfer": 770
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10014": {
+        "predictive": {
+          "chain": 270,
+          "interrupt": 366,
+          "transfer": 258
+        },
+        "random": {
+          "chain": 263,
+          "interrupt": 380,
+          "transfer": 254
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10015": {
+        "predictive": {
+          "chain": 139,
+          "interrupt": 512,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 64,
+          "interrupt": 391,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10016": {
+        "predictive": {
+          "chain": 1536,
+          "interrupt": 1024,
+          "transfer": 2048
+        },
+        "random": {
+          "chain": 260,
+          "interrupt": 760,
+          "transfer": 512
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10017": {
+        "predictive": {
+          "chain": 60,
+          "interrupt": 0,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 0,
+          "interrupt": 0,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10018": {
+        "predictive": {
+          "chain": 191,
+          "interrupt": 521,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 0,
+          "interrupt": 0,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10019": {
+        "predictive": {
+          "chain": 131,
+          "interrupt": 0,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 0,
+          "interrupt": 0,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10020": {
+        "predictive": {
+          "chain": 525,
+          "interrupt": 490,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 305,
+          "interrupt": 498,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10021": {
+        "predictive": {
+          "chain": 0,
+          "interrupt": 135,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 120,
+          "interrupt": 365,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10022": {
+        "predictive": {
+          "chain": 1024,
+          "interrupt": 256,
+          "transfer": 2048
+        },
+        "random": {
+          "chain": 562,
+          "interrupt": 145,
+          "transfer": 1018
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10023": {
+        "predictive": {
+          "chain": 124,
+          "interrupt": 111,
+          "transfer": 258
+        },
+        "random": {
+          "chain": 1536,
+          "interrupt": 1024,
+          "transfer": 2048
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10024": {
+        "predictive": {
+          "chain": 0,
+          "interrupt": 0,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 0,
+          "interrupt": 256,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10025": {
+        "predictive": {
+          "chain": 243,
+          "interrupt": 386,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 196,
+          "interrupt": 118,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10026": {
+        "predictive": {
+          "chain": 331,
+          "interrupt": 689,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 333,
+          "interrupt": 743,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10027": {
+        "predictive": {
+          "chain": 628,
+          "interrupt": 394,
+          "transfer": 1276
+        },
+        "random": {
+          "chain": 1410,
+          "interrupt": 774,
+          "transfer": 2048
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10028": {
+        "predictive": {
+          "chain": 64,
+          "interrupt": 137,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 1145,
+          "interrupt": 520,
+          "transfer": 2048
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10029": {
+        "predictive": {
+          "chain": 0,
+          "interrupt": 220,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 194,
+          "interrupt": 189,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10030": {
+        "predictive": {
+          "chain": 140,
+          "interrupt": 615,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 73,
+          "interrupt": 366,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10031": {
+        "predictive": {
+          "chain": 207,
+          "interrupt": 350,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 129,
+          "interrupt": 209,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10032": {
+        "predictive": {
+          "chain": 343,
+          "interrupt": 142,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 404,
+          "interrupt": 466,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10033": {
+        "predictive": {
+          "chain": 456,
+          "interrupt": 692,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 581,
+          "interrupt": 754,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10034": {
+        "predictive": {
+          "chain": 0,
+          "interrupt": 0,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 195,
+          "interrupt": 130,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10035": {
+        "predictive": {
+          "chain": 272,
+          "interrupt": 50,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 405,
+          "interrupt": 118,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10036": {
+        "predictive": {
+          "chain": 0,
+          "interrupt": 73,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 0,
+          "interrupt": 128,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10037": {
+        "predictive": {
+          "chain": 139,
+          "interrupt": 512,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 139,
+          "interrupt": 512,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10038": {
+        "predictive": {
+          "chain": 0,
+          "interrupt": 0,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 0,
+          "interrupt": 0,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10039": {
+        "predictive": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "random": {
+          "chain": 1406,
+          "interrupt": 506,
+          "transfer": 2048
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10040": {
+        "predictive": {
+          "chain": 0,
+          "interrupt": 256,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 67,
+          "interrupt": 123,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10041": {
+        "predictive": {
+          "chain": 0,
+          "interrupt": 282,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 1657,
+          "interrupt": 1544,
+          "transfer": 2048
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10042": {
+        "predictive": {
+          "chain": 0,
+          "interrupt": 135,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 128,
+          "interrupt": 550,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10043": {
+        "predictive": {
+          "chain": 632,
+          "interrupt": 283,
+          "transfer": 1280
+        },
+        "random": {
+          "chain": 270,
+          "interrupt": 138,
+          "transfer": 512
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10044": {
+        "predictive": {
+          "chain": 733,
+          "interrupt": 270,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 118,
+          "interrupt": 0,
+          "transfer": 254
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10045": {
+        "predictive": {
+          "chain": 392,
+          "interrupt": 810,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 252,
+          "interrupt": 776,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 714,
+          "interrupt": 1253,
+          "transfer": 0
+        }
+      },
+      "10046": {
+        "predictive": {
+          "chain": 139,
+          "interrupt": 512,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 139,
+          "interrupt": 512,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10047": {
+        "predictive": {
+          "chain": 331,
+          "interrupt": 494,
+          "transfer": 258
+        },
+        "random": {
+          "chain": 75,
+          "interrupt": 248,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10048": {
+        "predictive": {
+          "chain": 0,
+          "interrupt": 128,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 0,
+          "interrupt": 128,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10049": {
+        "predictive": {
+          "chain": 0,
+          "interrupt": 121,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 251,
+          "interrupt": 602,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10050": {
+        "predictive": {
+          "chain": 0,
+          "interrupt": 0,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 0,
+          "interrupt": 0,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10051": {
+        "predictive": {
+          "chain": 62,
+          "interrupt": 416,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 62,
+          "interrupt": 279,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10052": {
+        "predictive": {
+          "chain": 0,
+          "interrupt": 0,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 69,
+          "interrupt": 0,
+          "transfer": 258
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10053": {
+        "predictive": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "random": {
+          "chain": 373,
+          "interrupt": 1034,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10054": {
+        "predictive": {
+          "chain": 0,
+          "interrupt": 121,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 64,
+          "interrupt": 385,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10055": {
+        "predictive": {
+          "chain": 316,
+          "interrupt": 372,
+          "transfer": 254
+        },
+        "random": {
+          "chain": 1617,
+          "interrupt": 628,
+          "transfer": 2048
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10056": {
+        "predictive": {
+          "chain": 140,
+          "interrupt": 615,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 0,
+          "interrupt": 242,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10057": {
+        "predictive": {
+          "chain": 64,
+          "interrupt": 137,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 0,
+          "interrupt": 0,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10058": {
+        "predictive": {
+          "chain": 120,
+          "interrupt": 401,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 908,
+          "interrupt": 614,
+          "transfer": 1276
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10059": {
+        "predictive": {
+          "chain": 75,
+          "interrupt": 383,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 652,
+          "interrupt": 374,
+          "transfer": 1284
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10060": {
+        "predictive": {
+          "chain": 332,
+          "interrupt": 737,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 582,
+          "interrupt": 1041,
+          "transfer": 512
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10061": {
+        "predictive": {
+          "chain": 714,
+          "interrupt": 1253,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 140,
+          "interrupt": 496,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10062": {
+        "predictive": {
+          "chain": 125,
+          "interrupt": 0,
+          "transfer": 512
+        },
+        "random": {
+          "chain": 141,
+          "interrupt": 316,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10063": {
+        "predictive": {
+          "chain": 0,
+          "interrupt": 63,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 201,
+          "interrupt": 535,
+          "transfer": 254
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10064": {
+        "predictive": {
+          "chain": 139,
+          "interrupt": 512,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 64,
+          "interrupt": 385,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10065": {
+        "predictive": {
+          "chain": 73,
+          "interrupt": 100,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 66,
+          "interrupt": 73,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10066": {
+        "predictive": {
+          "chain": 0,
+          "interrupt": 0,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 256,
+          "interrupt": 660,
+          "transfer": 261
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10067": {
+        "predictive": {
+          "chain": 0,
+          "interrupt": 129,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 0,
+          "interrupt": 63,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10068": {
+        "predictive": {
+          "chain": 260,
+          "interrupt": 248,
+          "transfer": 512
+        },
+        "random": {
+          "chain": 69,
+          "interrupt": 401,
+          "transfer": 258
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10069": {
+        "predictive": {
+          "chain": 0,
+          "interrupt": 184,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 266,
+          "interrupt": 697,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10070": {
+        "predictive": {
+          "chain": 260,
+          "interrupt": 760,
+          "transfer": 512
+        },
+        "random": {
+          "chain": 0,
+          "interrupt": 256,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10071": {
+        "predictive": {
+          "chain": 133,
+          "interrupt": 81,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 75,
+          "interrupt": 124,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10072": {
+        "predictive": {
+          "chain": 257,
+          "interrupt": 402,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 257,
+          "interrupt": 793,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10073": {
+        "predictive": {
+          "chain": 1337,
+          "interrupt": 388,
+          "transfer": 2048
+        },
+        "random": {
+          "chain": 328,
+          "interrupt": 256,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10074": {
+        "predictive": {
+          "chain": 234,
+          "interrupt": 654,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 1801,
+          "interrupt": 1278,
+          "transfer": 2048
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10075": {
+        "predictive": {
+          "chain": 645,
+          "interrupt": 1021,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 454,
+          "interrupt": 956,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10076": {
+        "predictive": {
+          "chain": 454,
+          "interrupt": 573,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 1392,
+          "interrupt": 256,
+          "transfer": 2048
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10077": {
+        "predictive": {
+          "chain": 733,
+          "interrupt": 1307,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 193,
+          "interrupt": 137,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10078": {
+        "predictive": {
+          "chain": 467,
+          "interrupt": 483,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 1149,
+          "interrupt": 1289,
+          "transfer": 1284
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10079": {
+        "predictive": {
+          "chain": 463,
+          "interrupt": 584,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 333,
+          "interrupt": 342,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10080": {
+        "predictive": {
+          "chain": 339,
+          "interrupt": 581,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 593,
+          "interrupt": 111,
+          "transfer": 1030
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10081": {
+        "predictive": {
+          "chain": 60,
+          "interrupt": 270,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 436,
+          "interrupt": 259,
+          "transfer": 514
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10082": {
+        "predictive": {
+          "chain": 0,
+          "interrupt": 135,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 0,
+          "interrupt": 256,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 387,
+          "interrupt": 1286,
+          "transfer": 0
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10083": {
+        "predictive": {
+          "chain": 0,
+          "interrupt": 0,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 0,
+          "interrupt": 0,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10084": {
+        "predictive": {
+          "chain": 269,
+          "interrupt": 733,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 174,
+          "interrupt": 268,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10085": {
+        "predictive": {
+          "chain": 140,
+          "interrupt": 615,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 0,
+          "interrupt": 121,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10086": {
+        "predictive": {
+          "chain": 0,
+          "interrupt": 327,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 0,
+          "interrupt": 327,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10087": {
+        "predictive": {
+          "chain": 0,
+          "interrupt": 218,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 264,
+          "interrupt": 309,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10088": {
+        "predictive": {
+          "chain": 75,
+          "interrupt": 248,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 0,
+          "interrupt": 256,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10089": {
+        "predictive": {
+          "chain": 256,
+          "interrupt": 512,
+          "transfer": 512
+        },
+        "random": {
+          "chain": 197,
+          "interrupt": 249,
+          "transfer": 258
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10090": {
+        "predictive": {
+          "chain": 632,
+          "interrupt": 894,
+          "transfer": 514
+        },
+        "random": {
+          "chain": 1392,
+          "interrupt": 778,
+          "transfer": 2048
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10091": {
+        "predictive": {
+          "chain": 75,
+          "interrupt": 383,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 0,
+          "interrupt": 128,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10092": {
+        "predictive": {
+          "chain": 69,
+          "interrupt": 303,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 69,
+          "interrupt": 251,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10093": {
+        "predictive": {
+          "chain": 0,
+          "interrupt": 288,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 533,
+          "interrupt": 822,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10094": {
+        "predictive": {
+          "chain": 299,
+          "interrupt": 403,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 200,
+          "interrupt": 501,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10095": {
+        "predictive": {
+          "chain": 329,
+          "interrupt": 629,
+          "transfer": 512
+        },
+        "random": {
+          "chain": 516,
+          "interrupt": 766,
+          "transfer": 512
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10096": {
+        "predictive": {
+          "chain": 714,
+          "interrupt": 1253,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 269,
+          "interrupt": 733,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10097": {
+        "predictive": {
+          "chain": 819,
+          "interrupt": 885,
+          "transfer": 1018
+        },
+        "random": {
+          "chain": 767,
+          "interrupt": 366,
+          "transfer": 1284
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10098": {
+        "predictive": {
+          "chain": 73,
+          "interrupt": 366,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 64,
+          "interrupt": 385,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10099": {
+        "predictive": {
+          "chain": 0,
+          "interrupt": 256,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 454,
+          "interrupt": 573,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      },
+      "10100": {
+        "predictive": {
+          "chain": 66,
+          "interrupt": 130,
+          "transfer": 0
+        },
+        "random": {
+          "chain": 188,
+          "interrupt": 910,
+          "transfer": 0
+        },
+        "targeted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        },
+        "weighted": {
+          "chain": 2048,
+          "interrupt": 2048,
+          "transfer": 2048
+        }
+      }
+    },
+    "complete_pairs": {
+      "predictive": 95556,
+      "random": 112571,
+      "targeted": 609929,
+      "weighted": 610223
+    },
+    "config": "configs/frontier-v3.json",
+    "contrasts": {
+      "predictive": {
+        "losses": 0,
+        "targeted_minus_control_pp": 83.71956380208333,
+        "ties": 2,
+        "wins": 98
+      },
+      "random": {
+        "losses": 0,
+        "targeted_minus_control_pp": 80.9501953125,
+        "ties": 0,
+        "wins": 100
+      },
+      "weighted": {
+        "losses": 1,
+        "targeted_minus_control_pp": -0.0478515625,
+        "ties": 98,
+        "wins": 1
+      }
+    },
+    "controller_bytes": 476,
+    "locked": {
+      "key": 321964427,
+      "n": 2048
+    },
+    "primary_budget": 16,
+    "registered_gate": {
+      "absolute": 0.9,
+      "bytes": 512,
+      "gain": 0.1,
+      "loss": 0.02,
+      "win_rate": 0.8
+    },
+    "seed_pairs_per_arm": 614400,
+    "seeds": [
+      10001,
+      10002,
+      10003,
+      10004,
+      10005,
+      10006,
+      10007,
+      10008,
+      10009,
+      10010,
+      10011,
+      10012,
+      10013,
+      10014,
+      10015,
+      10016,
+      10017,
+      10018,
+      10019,
+      10020,
+      10021,
+      10022,
+      10023,
+      10024,
+      10025,
+      10026,
+      10027,
+      10028,
+      10029,
+      10030,
+      10031,
+      10032,
+      10033,
+      10034,
+      10035,
+      10036,
+      10037,
+      10038,
+      10039,
+      10040,
+      10041,
+      10042,
+      10043,
+      10044,
+      10045,
+      10046,
+      10047,
+      10048,
+      10049,
+      10050,
+      10051,
+      10052,
+      10053,
+      10054,
+      10055,
+      10056,
+      10057,
+      10058,
+      10059,
+      10060,
+      10061,
+      10062,
+      10063,
+      10064,
+      10065,
+      10066,
+      10067,
+      10068,
+      10069,
+      10070,
+      10071,
+      10072,
+      10073,
+      10074,
+      10075,
+      10076,
+      10077,
+      10078,
+      10079,
+      10080,
+      10081,
+      10082,
+      10083,
+      10084,
+      10085,
+      10086,
+      10087,
+      10088,
+      10089,
+      10090,
+      10091,
+      10092,
+      10093,
+      10094,
+      10095,
+      10096,
+      10097,
+      10098,
+      10099,
+      10100
+    ],
+    "sha256": {
+      "PROTOCOL-v3.md": "2b1bde28a50fe0b27eb37d7d1586d06fac95cb799cde051625e929b919c5a714",
+      "configs/freeze-v3.json": "6cca6961de8158cc37fd5c6b68f0056c951822c87d62e10c46d1d61a95b8ee68",
+      "configs/frontier-v3.json": "436002fef1715ed89973f32af021bd6457f8ef8719ee00c63e461a3428a1248f",
+      "runs/v3/10001/models.bin": "2ceeffb1cde8b1a45f222cb7f4fa588c67b5742a2443fe51e40b5a2057eed30c",
+      "runs/v3/10002/models.bin": "b27e0a71542ccd4f3f4b5557d24d70764314eb44d4b726c919d19135f334b56a",
+      "runs/v3/10003/models.bin": "813037d3c9972d272b5dd1bd03b03ea340c7804a1835efcb0556f02bb6244054",
+      "runs/v3/10004/models.bin": "ecb4153047eed5224b3c38aade3f08a18602a83c02e8d0d394c5cc86eba6d1e6",
+      "runs/v3/10005/models.bin": "5bd47fedc22b378f71dab60db114ba6b9c367c52fc3508220b5f16a698a07ceb",
+      "runs/v3/10006/models.bin": "6732b3d701f90f1b4a86ece3209631afdfe2b9fa558ab83a9da473e697a56123",
+      "runs/v3/10007/models.bin": "227af9d00b5f33fa62499ae1906819543aa87290fc9928c763ace6ac223a0680",
+      "runs/v3/10008/models.bin": "48178648cbdb78b63d26669921d7210a50476edd8f66867abcaec1d85f07e78f",
+      "runs/v3/10009/models.bin": "d4eac0a843716c3c75559ec79301805e1faa334208ba5687646097d42bc78585",
+      "runs/v3/10010/models.bin": "71068b61635e2b1a773ecbf90e2631dbce93ebc80133bf6855b1f5015766a47c",
+      "runs/v3/10011/models.bin": "2d27ae2b1a5c086019012e7b005bf97c1a0571ceac970bf7a1521a5d2408a5eb",
+      "runs/v3/10012/models.bin": "83b11d10279438854f35e4e449c580b7f65a28cbae38a19ecdd9d9697fe2bf03",
+      "runs/v3/10013/models.bin": "5a995423465bc6b51f1cc018d2fe6cf67646ee2ac95c40e929206f022010eccb",
+      "runs/v3/10014/models.bin": "abbc788421165f68a536d067a1df360fa1aababeeb645baee36d3c88b2a01d10",
+      "runs/v3/10015/models.bin": "327b9184ad0e2ab6029a61a4048c3fced1e50910c9f6cd9051e6419df6942292",
+      "runs/v3/10016/models.bin": "64a7a8dc514c3ff8c8a635e6728bb81c4c7532e3886a09fb8024478cb61cc665",
+      "runs/v3/10017/models.bin": "841d380556bcbef59e149a6f0125b55c836e712e23d0ce8212e5a1a526bcda8e",
+      "runs/v3/10018/models.bin": "d719a809ff5adab1eb9eb6e32ad2b2cbb9f2f010e9af77a6163ead8745261949",
+      "runs/v3/10019/models.bin": "33b5ce1d1af29609dcef2cf639b37a2af35d15302e4fea37337928cfa224d544",
+      "runs/v3/10020/models.bin": "de16fb65c89b02cef1d9964737cfc3d3a9bd22960c555398b6248256ae532ad4",
+      "runs/v3/10021/models.bin": "a37b389503adda21e9dda12f00b9593073866673d37118e7b2a673a56d1f0e06",
+      "runs/v3/10022/models.bin": "ded526133f218ef73f952e5be247b5e201e22ecc303c0bcdb6ec1e3893749869",
+      "runs/v3/10023/models.bin": "a90b3f3976c08c30c9a641fcc1b738952acdfb6967fe05a032d4bb024b87d1d0",
+      "runs/v3/10024/models.bin": "62536c3a7a8119009b27a5479cff38a079aaa25ed08fc3cfa1797771fd4023c5",
+      "runs/v3/10025/models.bin": "fff5d71a5dfd92f0c7d1b7267ea28e20caadd688cdd3de7bf281a51688d19804",
+      "runs/v3/10026/models.bin": "346000c779ae9b698f043a359916b05e5542b7ba3c524052458e2306aafbbafe",
+      "runs/v3/10027/models.bin": "c400a50a8c2b2a81a690e585d67d4966f077713bc963ba5af58499dcb4d4393c",
+      "runs/v3/10028/models.bin": "6a317f94a9c62ceec811507075d9676d4a18174a9f8fffaf04d274947f683c9d",
+      "runs/v3/10029/models.bin": "a0c035af964f5d2771a360a1df559401dfc03d22e55a87ffcfa08f45c66e2e94",
+      "runs/v3/10030/models.bin": "9deb84b31ffc75b997b320cdaa4e8c6d9d3daadf2d6476101b80a671ee9cdf44",
+      "runs/v3/10031/models.bin": "a2a96335ec56c8eeaa1e1c98524498ff0d415f3e472b47d3f5106a3b7caa0096",
+      "runs/v3/10032/models.bin": "703a05e5a204dc68b09ca475933fe4fe78d3a130be2d552e3fa2c35123c1d114",
+      "runs/v3/10033/models.bin": "568ea23eeb84e3dd2406e276a57daa56c0dab07509dfda6b649c0925982102bc",
+      "runs/v3/10034/models.bin": "8992603d0b4e9999f7a631e010142d90a482f4005d61d2cd622ad3c455631692",
+      "runs/v3/10035/models.bin": "ede8847445082ac1ef67f19716f8d1034382a14149e92720b3c671b0cc7395d8",
+      "runs/v3/10036/models.bin": "c8478eef01347954e777ede13e15a46b7321261d6f89cc41b5df53e2a90f2fc2",
+      "runs/v3/10037/models.bin": "79da51cc6308fc35206b4525c5371f6f55fb183e1850e8666b69107bfeae988c",
+      "runs/v3/10038/models.bin": "f81ddceacab4b11531a35a54fd3bdbeaaf4ab24833dd671484323d43decf6771",
+      "runs/v3/10039/models.bin": "9d690e3f9d0ea9e24c91f76e294f53795e8b4fec90d90fa6c38a2042e8048c2e",
+      "runs/v3/10040/models.bin": "4ce0e5f8449466925efad0ef7fc902a52c8eee2f83ab56db364640360853e4dd",
+      "runs/v3/10041/models.bin": "6121208eba9073ddfcbfeacbd01eb449ada6d56ec176dac44158fb254d93686c",
+      "runs/v3/10042/models.bin": "da69dfcdd8f55c3543257e3019093a61af68959bf364ea95196c347fb078bbef",
+      "runs/v3/10043/models.bin": "7910b330c44933f4e299596975766a4b76a19afa326d59a114c2a147391a0302",
+      "runs/v3/10044/models.bin": "7084b499fc3ca40e8c52f20814414f61219abc108ecd507efef2bbbced6e5b06",
+      "runs/v3/10045/models.bin": "5f3d007da46afa084a57624b1a7de803ac508307faf6f85cbe1089cff2c27fff",
+      "runs/v3/10046/models.bin": "8061646bf3de9b5d704fed1b9cabfd35df0c9018331e91b803349950420e6757",
+      "runs/v3/10047/models.bin": "f7b4e95221779c4183cd8c953da8314e07224990082f25020613ac8d34e14d1c",
+      "runs/v3/10048/models.bin": "6ff4eb825ee91884efbb2b25f36a5e137dafacd1ed3dc95a143ea796d365aa1f",
+      "runs/v3/10049/models.bin": "64bcb03e33c389485222b5c8e9a8d4a81aea7b4830067b27c7cf0fcccc30a6ec",
+      "runs/v3/10050/models.bin": "96d514d3ae18c964021f9511297d15be6973243bf9ba6e1ea91cff60805a1780",
+      "runs/v3/10051/models.bin": "6072b28f749b5b92467fc60b945690b534b086df814e2d28993145f2b2e9fe18",
+      "runs/v3/10052/models.bin": "9eb4fb307d4eebd03b61e459d38334b12e12029043a76de593a32d880294ea36",
+      "runs/v3/10053/models.bin": "5ecbabd8e6c4de7eef4adbd4d0753ba3407460c7bec79a26a144c61203f08fcc",
+      "runs/v3/10054/models.bin": "2b61aa6c74e217fd21fc7b1959d5341e81ee794cb02a9c4ee9cdd8bfa5ff9d7c",
+      "runs/v3/10055/models.bin": "5bcca5276d16f821fd338e4a7896ecab93ef0114b37ed607b684bf8a0b1585ad",
+      "runs/v3/10056/models.bin": "ec3602551962c56e723878435b96af366a6f0a3dbe85b830332c9bc170eb9cfe",
+      "runs/v3/10057/models.bin": "18349a8f6db9eeb9130ae92632e26ddc3d77341bf00816a1820b650420188cbb",
+      "runs/v3/10058/models.bin": "c35ec69aca9231ded923f3dd48eb1d409091d76088fe64a7c4e7dbea49629b70",
+      "runs/v3/10059/models.bin": "010d43ac68e0cd4054065a876263c44c918774be1bd632754de76a2198b0dd17",
+      "runs/v3/10060/models.bin": "5dcfa1bb33104372d9f8f34801da08e3111c466a9df7797a18ce43dc7d296249",
+      "runs/v3/10061/models.bin": "99cf8876e3552b7e0e87d000b5749237718e9d32f38c3933ed65e3f1cb6cb04b",
+      "runs/v3/10062/models.bin": "57970df48ffeb1d2a80ad09c320b00f60d64d3733dbcf2ab90621e3cb955d066",
+      "runs/v3/10063/models.bin": "26f506b700aa903042eed2cc1997879e79b9505ab0475be6accf31b5897b209e",
+      "runs/v3/10064/models.bin": "10001b77a8eb18d6eabed44de4699af01fd8f58d7ffde5c4734ba8613c59fdbd",
+      "runs/v3/10065/models.bin": "2d3020626a823060c28685cf2fe8bb9dbe53ae47c2a277537b561ad82a0bb1cc",
+      "runs/v3/10066/models.bin": "7b8c407c5df3d46400ce6cfb95c89161429c440a3882bbdc27e1d58c26b81b70",
+      "runs/v3/10067/models.bin": "e66df2c0d2025083cbcabf3255e0e33ba32b1cbffe41a6fa5d75d198405db340",
+      "runs/v3/10068/models.bin": "4550f0a54b3f443746b9c6629b1f35736929702b2fab8ccefeed3490cb065118",
+      "runs/v3/10069/models.bin": "c21a064f510a627e164483e17c5502ee88b0db4fa9ada335d15230d6253c8da2",
+      "runs/v3/10070/models.bin": "b91e57a9b51af80ae22355001e704d6d8aba58d328c1c28f6c641fed9ac61fe8",
+      "runs/v3/10071/models.bin": "06af74dcd69ccfd9b39d1c68b78c6578cda14de3ab080ce96e3376ced74f11f8",
+      "runs/v3/10072/models.bin": "3f9929e896155155912c9e34128a98b1b15ea26b7aef288477fb41931972d99f",
+      "runs/v3/10073/models.bin": "1effaf4eb53d276093d0adc6c18db37c8809cd270b44a7c46a708d631fb69b33",
+      "runs/v3/10074/models.bin": "9391f4dea872029fc15e8dd5578b4d0447e715aa093a4f3d3860b41fa14de5f2",
+      "runs/v3/10075/models.bin": "937231c0293ec69132fa72dae30442e605d3d097bacba41a45c4f4ceacc8e1ff",
+      "runs/v3/10076/models.bin": "3c51b23c8e8884657fd10bc47188464f08e076f48337928ce6d31d39fa1eaba6",
+      "runs/v3/10077/models.bin": "2311a47908f74dd01cda96bf4ddae8a793f29f7cf1ff32171852ad9945dcf936",
+      "runs/v3/10078/models.bin": "597216f814c88f9ad6bfd0bdd229b7e652fd408ca704e5e6954090714f8a4296",
+      "runs/v3/10079/models.bin": "1be44a97091ada2fc2dc6f0746eef130e16ee20afd0f79a59ae53873d8ccff83",
+      "runs/v3/10080/models.bin": "1e20017b59b1ce653dc5f869b947b408c5ae7e4d141284dceb7aaaf0a4a19422",
+      "runs/v3/10081/models.bin": "176d6ef9a79dfcc7e26af85046e67cbd6ff4db06932fe2b5a37c12b9667ac98a",
+      "runs/v3/10082/models.bin": "ef3e38c3bc4c7c079f2f225b56c164df44d63eacfc9e57e021b730ff0c56fd9b",
+      "runs/v3/10083/models.bin": "9217914dc7c3b93a56b8332c27b3599af3ffe39932f5b5fc005220b16eb14641",
+      "runs/v3/10084/models.bin": "ceee3cfb015756cd0b63c4dc891a1610c40bf29e094c5ca5c11037466b59ea72",
+      "runs/v3/10085/models.bin": "0c8d572c9a8dc6b9e4fbb2f44061e900bfcd359d48a12c3c7be64052c0d0bfa4",
+      "runs/v3/10086/models.bin": "b2accb4e921d6486e7bcddcf120be14eb4665ab2cf149bb18163da3f23511c37",
+      "runs/v3/10087/models.bin": "985f1a8b011845bba34601aff4e8bf02427b68cd4b75f3c7a658f076450d3142",
+      "runs/v3/10088/models.bin": "adce6acf620f925ce9f68badb531bcc4b0a6c58828a56b9e777a328e60d1ae15",
+      "runs/v3/10089/models.bin": "118512fb223b7a5a2d8033803eda32e684abf52a6ec36870a55137100caed39e",
+      "runs/v3/10090/models.bin": "c50f6c3a8c9bb48d0262e92e2696608c4b8a77b321acc7b91c441c353b8b7394",
+      "runs/v3/10091/models.bin": "211e2fb669aee4d9bb201798f203ca815504c4de33fa2911639918aa32392669",
+      "runs/v3/10092/models.bin": "8eaa050d7fed54f03665cf758ad27c4e20d965d653add25628a923643174e591",
+      "runs/v3/10093/models.bin": "910f4e948a520b591a2aa412682f3a976d232658ced0c1c1274e1453a4a5df7d",
+      "runs/v3/10094/models.bin": "168d77f95f7c934fdcf135d270aad3ad7cd437c3a4def585d1eb8557f998a443",
+      "runs/v3/10095/models.bin": "badb5324941347e70c18cd8c20e14e8c9835b794be0bf3ea94689b11433513c5",
+      "runs/v3/10096/models.bin": "dec1d1639ee875805b0e471f1a4a56f28524737f8a015603977588ac4987699b",
+      "runs/v3/10097/models.bin": "20701ca647e59ab66980d1ac39dacbf353d49d6317fe29f394985099cb17feb5",
+      "runs/v3/10098/models.bin": "ec61ff23afc7d13481096ad17aa2401034a516975c64da07dfbc00ef052f1336",
+      "runs/v3/10099/models.bin": "87a1f75428a00924fd227884f1c82cb0857d6bff540caf21371d5bc14e37a26f",
+      "runs/v3/10100/models.bin": "bfbaf05807c27db6b6f7b79713830ab2860992c5a886c2b9bef997ee45480313",
+      "runs/v3/locked.json.gz": "617b1ec67b08ff310689d075fe7afa953a6e22cfd416a6326d4c864378dbbf9b",
+      "runs/v3/receipt.json": "01f0c3115247f835fc3030797e759aca879f99499172d1f116f60e16b009a391",
+      "runs/v3/reference.cpt": "4cd65164026dafb8994b93d8cec84b7d18ee8e79729fba582be6b7b1c1586239"
+    },
+    "targeted_meets_absolute_floor": true
+  }
+}
