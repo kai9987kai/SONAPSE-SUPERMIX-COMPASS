@@ -48,6 +48,7 @@ def main():
     from experiment import run
     from verify import recount
     from render import draw
+    from report import build
 
     original = recount()
     if not args.development_only:
@@ -63,6 +64,9 @@ def main():
         for plot in (folder / "plots").glob("*.svg"):
             if plot.read_bytes() != (ROOT / "plots" / plot.name).read_bytes():
                 raise ValueError(f"Figure differs at {plot.name}")
+        build(replay, folder / "plots", folder / "REPORT.html")
+        if (folder / "REPORT.html").read_bytes() != (ROOT / "REPORT.html").read_bytes():
+            raise ValueError("Offline report differs from the recorded version")
     subprocess.run([sys.executable, "-m", "unittest", "-v", "test_screen"], check=True)
     print("PASS: exact development receipts, paired decisions, intervals and five figures.")
 
